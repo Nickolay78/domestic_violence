@@ -1,0 +1,418 @@
+{
+  "generated_at": "2026-12-24T00:48:08",
+  "database_span": {
+    "min_year": 2006,
+    "max_year": 2026,
+    "datasets_count": 25,
+    "total_raw_rows_in_db": 160504276
+  },
+  "criminal_corpus": {
+    "total_decisions": 51133,
+    "unique_cases": 12552,
+    "with_url": 47674,
+    "url_recovered_from_earlier_slice": 6,
+    "verdicts_total": 9442,
+    "verdicts_with_url": 8700,
+    "postanovy_total": 1335,
+    "postanovy_with_url": 1314,
+    "ukhvaly_total": 40333,
+    "ukhvaly_with_url": 37637,
+    "other_forms_total": 23,
+    "other_forms_with_url": 23
+  },
+  "non_criminal_anomalies": 0,
+  "by_year": [
+    {
+      "year": 2019,
+      "total_decisions": 1565,
+      "unique_cases": 631,
+      "with_url": 1303,
+      "verdicts_total": 225,
+      "verdicts_with_url": 184,
+      "postanovy_total": 67,
+      "postanovy_with_url": 64,
+      "ukhvaly_total": 1273,
+      "ukhvaly_with_url": 1055,
+      "other_forms_total": 0
+    },
+    {
+      "year": 2020,
+      "total_decisions": 5285,
+      "unique_cases": 1942,
+      "with_url": 4220,
+      "verdicts_total": 922,
+      "verdicts_with_url": 702,
+      "postanovy_total": 151,
+      "postanovy_with_url": 144,
+      "ukhvaly_total": 4211,
+      "ukhvaly_with_url": 3373,
+      "other_forms_total": 1
+    },
+    {
+      "year": 2021,
+      "total_decisions": 7449,
+      "unique_cases": 2621,
+      "with_url": 6022,
+      "verdicts_total": 1503,
+      "verdicts_with_url": 1194,
+      "postanovy_total": 156,
+      "postanovy_with_url": 146,
+      "ukhvaly_total": 5787,
+      "ukhvaly_with_url": 4679,
+      "other_forms_total": 3
+    },
+    {
+      "year": 2022,
+      "total_decisions": 4888,
+      "unique_cases": 1893,
+      "with_url": 4637,
+      "verdicts_total": 1022,
+      "verdicts_with_url": 968,
+      "postanovy_total": 115,
+      "postanovy_with_url": 115,
+      "ukhvaly_total": 3749,
+      "ukhvaly_with_url": 3552,
+      "other_forms_total": 2
+    },
+    {
+      "year": 2023,
+      "total_decisions": 7804,
+      "unique_cases": 2767,
+      "with_url": 7672,
+      "verdicts_total": 1616,
+      "verdicts_with_url": 1593,
+      "postanovy_total": 241,
+      "postanovy_with_url": 241,
+      "ukhvaly_total": 5942,
+      "ukhvaly_with_url": 5833,
+      "other_forms_total": 5
+    },
+    {
+      "year": 2024,
+      "total_decisions": 9239,
+      "unique_cases": 3127,
+      "with_url": 9037,
+      "verdicts_total": 1751,
+      "verdicts_with_url": 1689,
+      "postanovy_total": 274,
+      "postanovy_with_url": 274,
+      "ukhvaly_total": 7205,
+      "ukhvaly_with_url": 7065,
+      "other_forms_total": 9
+    },
+    {
+      "year": 2025,
+      "total_decisions": 8422,
+      "unique_cases": 2791,
+      "with_url": 8349,
+      "verdicts_total": 1444,
+      "verdicts_with_url": 1421,
+      "postanovy_total": 224,
+      "postanovy_with_url": 223,
+      "ukhvaly_total": 6751,
+      "ukhvaly_with_url": 6702,
+      "other_forms_total": 3
+    },
+    {
+      "year": 2026,
+      "total_decisions": 6481,
+      "unique_cases": 2056,
+      "with_url": 6434,
+      "verdicts_total": 959,
+      "verdicts_with_url": 949,
+      "postanovy_total": 107,
+      "postanovy_with_url": 107,
+      "ukhvaly_total": 5415,
+      "ukhvaly_with_url": 5378,
+      "other_forms_total": 0
+    }
+  ],
+  "by_judgment_form": [
+    {
+      "judgment_code": "5",
+      "judgment_name": "Ухвала",
+      "total_decisions": 40333,
+      "with_url": 37637,
+      "share_pct": 78.88
+    },
+    {
+      "judgment_code": "1",
+      "judgment_name": "Вирок",
+      "total_decisions": 9442,
+      "with_url": 8700,
+      "share_pct": 18.47
+    },
+    {
+      "judgment_code": "2",
+      "judgment_name": "Постанова",
+      "total_decisions": 1335,
+      "with_url": 1314,
+      "share_pct": 2.61
+    },
+    {
+      "judgment_code": "3",
+      "judgment_name": "Рішення",
+      "total_decisions": 15,
+      "with_url": 15,
+      "share_pct": 0.03
+    },
+    {
+      "judgment_code": "4",
+      "judgment_name": "Судовий наказ",
+      "total_decisions": 4,
+      "with_url": 4,
+      "share_pct": 0.01
+    },
+    {
+      "judgment_code": "10",
+      "judgment_name": "Окрема думка",
+      "total_decisions": 4,
+      "with_url": 4,
+      "share_pct": 0.01
+    }
+  ],
+  "by_instance": [
+    {
+      "instance_code": "3",
+      "instance_name": "Перша",
+      "total_decisions": 47860,
+      "verdicts_total": 9283,
+      "postanovy_total": 1306,
+      "ukhvaly_total": 37252,
+      "other_forms_total": 19
+    },
+    {
+      "instance_code": "2",
+      "instance_name": "Апеляційна",
+      "total_decisions": 3162,
+      "verdicts_total": 159,
+      "postanovy_total": 12,
+      "ukhvaly_total": 2987,
+      "other_forms_total": 4
+    },
+    {
+      "instance_code": "1",
+      "instance_name": "Касаційна",
+      "total_decisions": 111,
+      "verdicts_total": 0,
+      "postanovy_total": 17,
+      "ukhvaly_total": 94,
+      "other_forms_total": 0
+    }
+  ],
+  "download_verdicts": {
+    "requested": 8700,
+    "status_counts": {
+      "already_present": 808,
+      "downloaded_ok": 7868,
+      "http_error": 24
+    },
+    "ready_texts_total": 8676,
+    "error_count": 24,
+    "elapsed_sec": 116.75,
+    "errors_sample": [
+      {
+        "doc_id": "108989077",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "108988485",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "86018745",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "83005215",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "83605909",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82808015",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82900654",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "83037009",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82893632",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82839565",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82781280",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82657872",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82871869",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81831585",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "80919329",
+        "judgment_name": "Вирок",
+        "status": "http_error",
+        "error": "HTTP 404"
+      }
+    ]
+  },
+  "download_postanovy": {
+    "requested": 1314,
+    "status_counts": {
+      "downloaded_ok": 1302,
+      "http_error": 12
+    },
+    "ready_texts_total": 1302,
+    "error_count": 12,
+    "elapsed_sec": 10.7,
+    "errors_sample": [
+      {
+        "doc_id": "86142078",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82712992",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82867711",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82917919",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82631809",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "83093245",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "80001353",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81209224",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "80911185",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81993247",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "80949562",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82049842",
+        "judgment_name": "Постанова",
+        "status": "http_error",
+        "error": "HTTP 404"
+      }
+    ]
+  },
+  "download_other": {
+    "requested": 23,
+    "status_counts": {
+      "downloaded_ok": 23
+    },
+    "ready_texts_total": 23,
+    "error_count": 0,
+    "elapsed_sec": 1.92,
+    "errors_sample": []
+  },
+  "download_ukhvaly_sample": {
+    "requested": 60,
+    "status_counts": {
+      "downloaded_ok": 60
+    },
+    "ready_texts_total": 60,
+    "error_count": 0,
+    "elapsed_sec": 2.7,
+    "errors_sample": []
+  },
+  "ready_queues": {
+    "verdicts_ready": 8676,
+    "postanovy_ready": 1302,
+    "other_ready": 23,
+    "ukhvaly_sample_ready": 60,
+    "final_decisions_ready": 9978
+  },
+  "elapsed_sec": 257.03
+}

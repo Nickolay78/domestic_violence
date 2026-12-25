@@ -1,0 +1,27 @@
+﻿doc_id,cause_num,adjudication_date,court_name,edrsr_judgment_name,detected_class,reason,char_len,txt_path
+103308155,510/1248/21,2022-02-01,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,2616,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\103308155.txt
+105224736,510/2/22,2022-07-13,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,2075,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\105224736.txt
+106251782,476/305/22,2022-09-15,Єланецький районний суд Миколаївської області,Вирок,ukhvala,title_ukhvala,1111,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\106251782.txt
+107016224,510/2/22,2022-10-31,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,3059,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\107016224.txt
+110461393,204/8589/22,2023-03-21,Чечелівський районний суд міста Дніпра,Вирок,ukhvala,title_ukhvala,2295,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\110461393.txt
+112733008,511/2406/23,2023-08-10,Роздільнянський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,1681,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\112733008.txt
+113199396,511/2707/23,2023-09-04,Роздільнянський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,2073,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\113199396.txt
+122329047,490/8261/23,2024-09-10,Центральний районний суд м. Миколаєва,Вирок,ukhvala,title_ukhvala,1611,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\122329047.txt
+123775746,490/5519/22,2024-10-17,Центральний районний суд м. Миколаєва,Вирок,ukhvala,title_ukhvala,2899,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\123775746.txt
+125252735,510/206/25,2025-02-19,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,1923,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\125252735.txt
+125252736,510/227/25,2025-02-19,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,1980,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\125252736.txt
+126001715,490/8261/23,2025-02-25,Центральний районний суд м. Миколаєва,Вирок,ukhvala,title_ukhvala,1606,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\126001715.txt
+130090802,350/1631/24,2025-09-10,Івано-Франківський апеляційний суд,Вирок,unknown,unrecognized_header,15602,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\130090802.txt
+131142799,510/2178/24,2025-10-21,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,2006,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\131142799.txt
+131142800,510/2179/24,2025-10-21,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,2003,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\131142800.txt
+133482981,510/2178/24,2026-01-22,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,3080,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\133482981.txt
+133482982,510/2179/24,2026-01-22,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,3034,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\133482982.txt
+133649594,237/519/24,2026-01-28,Центрально-Міський районний суд м. Кривого Рогу,Вирок,ukhvala,title_ukhvala,1671,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\133649594.txt
+134259417,510/2294/25,2026-02-23,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,2002,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\134259417.txt
+134644593,237/519/24,2026-03-09,Центрально-Міський районний суд м. Кривого Рогу,Вирок,ukhvala,title_ukhvala,3973,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\134644593.txt
+135480251,237/519/24,2026-04-07,Центрально-Міський районний суд м. Кривого Рогу,Вирок,ukhvala,title_ukhvala,2959,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\135480251.txt
+136916549,237/519/24,2026-05-28,Центрально-Міський районний суд м. Кривого Рогу,Вирок,ukhvala,title_ukhvala,3749,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\136916549.txt
+84763336,510/1963/19,2019-10-07,Ренійський районний суд Одеської області,Вирок,ukhvala,title_ukhvala,1516,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\84763336.txt
+92613131,476/158/20,2020-11-03,Єланецький районний суд Миколаївської області,Вирок,ukhvala,title_ukhvala,1214,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\92613131.txt
+96156033,476/40/21,2021-04-08,Єланецький районний суд Миколаївської області,Вирок,ukhvala,title_ukhvala,1693,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\96156033.txt
+96873626,476/821/20,2021-05-13,Єланецький районний суд Миколаївської області,Вирок,ukhvala,title_ukhvala,1321,D:\Projects_Antigravity\court_analytics\domestic_violence_126_1\texts\verdicts\96873626.txt

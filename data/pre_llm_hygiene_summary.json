@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-24T07:27:44",
+  "clean_verdicts_total": 8664,
+  "verdict_full": 8373,
+  "verdict_operative_only": 291,
+  "rescued_from_other_segments": 14,
+  "excluded_from_verdicts_dir": 26,
+  "char_len_median": 10533,
+  "char_len_p95": 22431,
+  "char_len_over_24k": 345,
+  "by_source_segment": {
+    "verdicts": {
+      "verdict_full": 8360,
+      "ukhvala": 25,
+      "verdict_operative_only": 290,
+      "unknown": 1
+    },
+    "postanovy": {
+      "ukhvala": 1267,
+      "verdict_full": 6,
+      "postanova": 26,
+      "unknown": 2,
+      "verdict_operative_only": 1
+    },
+    "other": {
+      "dissent": 4,
+      "ukhvala": 12,
+      "verdict_full": 7
+    }
+  }
+}
