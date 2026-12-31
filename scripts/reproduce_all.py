@@ -476,6 +476,108 @@ def reproduce() -> None:
     fig.savefig(CHARTS_DIR / "fig5_punishment_evolution_and_military.png", dpi=300)
     plt.close(fig)
 
+    # Step 3b: Self-contained logistic regression models (OR & 95% CI) directly from CSV
+    import math
+
+    def fit_logit(X_arr, y_arr, names):
+        Xd = np.column_stack([np.ones(len(y_arr)), X_arr])
+        k = Xd.shape[1]
+        beta = np.zeros(k, dtype=float)
+        for _ in range(50):
+            z = np.clip(Xd @ beta, -30, 30)
+            p = 1.0 / (1.0 + np.exp(-z))
+            W = np.clip(p * (1.0 - p), 1e-9, None)
+            step = np.linalg.solve(Xd.T @ (Xd * W[:, None]) + 1e-8 * np.eye(k), Xd.T @ (y_arr - p))
+            beta += step
+            if np.max(np.abs(step)) < 1e-8:
+                break
+        z = np.clip(Xd @ beta, -30, 30)
+        p = 1.0 / (1.0 + np.exp(-z))
+        W = np.clip(p * (1.0 - p), 1e-9, None)
+        se = np.sqrt(np.diag(np.linalg.inv(Xd.T @ (Xd * W[:, None]))))
+        out = {}
+        for idx, nm in enumerate(["intercept"] + names):
+            b, s = float(beta[idx]), float(se[idx])
+            out[nm] = {
+                "OR": round(math.exp(max(-20, min(20, b))), 2),
+                "CI95_low": round(math.exp(max(-20, min(20, b - 1.96 * s))), 2),
+                "CI95_high": round(math.exp(max(-20, min(20, b + 1.96 * s))), 2),
+            }
+        return out
+
+    def is_real_imp(r):
+        return r["final_punishment_type"] == "позбавлення_волі" and r["probation_release_75"] != "True"
+
+    def has_sep(r):
+        return any(tok in r["restrictive_measures_91_1"] for tok in ("п1_", "п3_", "п4_"))
+
+    def is_phys_post(r):
+        return r["physical_violence_in_facts"] == "True" and str(r["doc_id"]).strip() not in fp_phys_ids
+
+    # Mothers vs Partners models (real imprisonment OR=1.75, separation measures OR=0.64)
+    p_toks = ("співмешканка", "дружина", "колишня_дружина", "чоловік", "колишній_чоловік")
+    mothers = [r for r in guilty_full if "мати" in r["victim_relations"] and not any(t in r["victim_relations"] for t in p_toks)]
+    partners = [r for r in guilty_full if any(t in r["victim_relations"] for t in p_toks) and "мати" not in r["victim_relations"]]
+    mp_all = mothers + partners
+    mp_yrs = sorted(set(r["adj_year"] for r in mp_all))
+    X_mp = np.array([
+        [
+            1.0 if "мати" in r["victim_relations"] else 0.0,
+            1.0 if r["prior_conviction_status"] == "судимий" else 0.0,
+            1.0 if r["cumulation_70_71_applied"] != "ні" else 0.0,
+        ] + [1.0 if r["adj_year"] == y else 0.0 for y in mp_yrs[1:]]
+        for r in mp_all
+    ])
+    logit_mp_imp = fit_logit(X_mp, np.array([1.0 if is_real_imp(r) else 0.0 for r in mp_all]), ["mother", "prior", "cum"] + mp_yrs[1:])["mother"]
+    logit_mp_sep = fit_logit(X_mp, np.array([1.0 if has_sep(r) else 0.0 for r in mp_all]), ["mother", "prior", "cum"] + mp_yrs[1:])["mother"]
+
+    # Active military vs Civilians 2024-2026 models (Art 91-1 main + sensitivity + concurrency real imprisonment)
+    mc = [r for r in guilty_full if r["offender_military_or_ubd"] in {"діючий_військовослужбовець", "ні"} and r["adj_year"] in {"2024", "2025", "2026"}]
+
+    def run_mil_91(sub):
+        X = np.array([
+            [
+                1.0 if r["offender_military_or_ubd"] == "діючий_військовослужбовець" else 0.0,
+                1.0 if r["adj_year"] == "2025" else 0.0,
+                1.0 if r["adj_year"] == "2026" else 0.0,
+                1.0 if r["prior_conviction_status"] == "судимий" else 0.0,
+                1.0 if r["cumulation_70_71_applied"] != "ні" else 0.0,
+                1.0 if is_phys_post(r) else 0.0,
+            ]
+            for r in sub
+        ])
+        y = np.array([1.0 if r["restrictive_measures_91_1"].strip() else 0.0 for r in sub])
+        return fit_logit(X, y, ["mil", "y25", "y26", "prior", "cum", "phys"])["mil"]
+
+    logit_mil_91 = run_mil_91(mc)
+    logit_mil_91_no56 = run_mil_91([r for r in mc if not (r["offender_military_or_ubd"] == "діючий_військовослужбовець" and r["offender_employment"] == "не_працює")])
+    logit_mil_91_noncust = run_mil_91([r for r in mc if not (r["final_punishment_type"] in {"позбавлення_волі", "обмеження_волі"} and r["probation_release_75"] != "True")])
+
+    mc_cum = [r for r in mc if r["cumulation_70_71_applied"] != "ні"]
+    X_cum = np.array([
+        [
+            1.0 if r["offender_military_or_ubd"] == "діючий_військовослужбовець" else 0.0,
+            1.0 if r["adj_year"] == "2025" else 0.0,
+            1.0 if r["adj_year"] == "2026" else 0.0,
+            1.0 if r["prior_conviction_status"] == "судимий" else 0.0,
+            1.0 if r["cumulation_70_71_applied"] == "ст_71_сукупність_вироків" else 0.0,
+        ]
+        for r in mc_cum
+    ])
+    logit_mil_cum_imp = fit_logit(X_cum, np.array([1.0 if is_real_imp(r) else 0.0 for r in mc_cum]), ["mil", "y25", "y26", "prior", "st71"])["mil"]
+
+    models_out = {
+        "mothers_real_imprisonment": logit_mp_imp,
+        "mothers_separation_measures": logit_mp_sep,
+        "military_art91_2024_2026": logit_mil_91,
+        "military_art91_excl_56_unemployed": logit_mil_91_no56,
+        "military_art91_non_custodial": logit_mil_91_noncust,
+        "military_concurrency_real_imprisonment": logit_mil_cum_imp,
+    }
+    (TABLES_DIR / "logistic_models_summary.json").write_text(
+        json.dumps(models_out, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+
     # Step 4: strict assertions verifying exact match with published manuscript
     assert N == 8279, f"Expected N=8279, got {N}"
     assert N_g == 8243, f"Expected guilty=8243, got {N_g}"
@@ -486,7 +588,13 @@ def reproduce() -> None:
     assert phys_qual_post == 2339, f"Expected post-audit phys_qual=2339, got {phys_qual_post}"
     assert phys_gap_post == 1132, f"Expected post-audit phys_gap=1132, got {phys_gap_post}"
     assert confirmed_minor_n == 203, f"Expected confirmed minor victims=203, got {confirmed_minor_n}"
-    print("[4/4] РЕПЛІКАЦІЯ ПРОЙШЛА УСПІШНО! Усі контрольні показники статті (включно з аудитом та 2024-2026) підтверджено на 100%.")
+    assert abs(logit_mp_imp["OR"] - 1.75) <= 0.015, f"Expected mother imp OR~1.75, got {logit_mp_imp}"
+    assert abs(logit_mp_sep["OR"] - 0.64) <= 0.015, f"Expected mother sep OR~0.64, got {logit_mp_sep}"
+    assert abs(logit_mil_91["OR"] - 0.54) <= 0.015, f"Expected mil 91-1 OR~0.54, got {logit_mil_91}"
+    assert abs(logit_mil_91_no56["OR"] - 0.48) <= 0.015, f"Expected mil 91-1 no56 OR~0.48, got {logit_mil_91_no56}"
+    assert abs(logit_mil_91_noncust["OR"] - 0.47) <= 0.015, f"Expected mil 91-1 noncust OR~0.47, got {logit_mil_91_noncust}"
+    assert abs(logit_mil_cum_imp["OR"] - 1.98) <= 0.015, f"Expected mil cum imp OR~1.98, got {logit_mil_cum_imp}"
+    print("[4/4] РЕПЛІКАЦІЯ ПРОЙШЛА УСПІШНО! Усі контрольні показники статті (включно з аудитом, 2024-2026 та логістичними моделями OR) підтверджено на 100%.")
 
 
 if __name__ == "__main__":
