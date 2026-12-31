@@ -1,5 +1,5 @@
 {
-  "replicated_at": "2026-12-24T18:37:28",
+  "replicated_at": "2026-12-31T16:24:56",
   "N_raw": 8664,
   "N_excluded": 385,
   "N_clean_unique": 8279,
@@ -8,7 +8,12 @@
   "acquittals": 17,
   "military_ubd_total": 612,
   "st_91_1_total": 2539,
-  "physical_in_facts": 3791,
-  "physical_qualified": 2174,
-  "physical_gap_not_qualified": 1721
+  "physical_in_facts_raw": 3791,
+  "physical_in_facts_post_audit": 3581,
+  "physical_qualified_raw": 2174,
+  "physical_qualified_post_audit": 2339,
+  "physical_gap_raw": 1721,
+  "physical_gap_confirmed_post_audit": 1132,
+  "minor_victims_confirmed_post_audit": 203,
+  "minor_victims_fp_witness_confusion": 700
 }

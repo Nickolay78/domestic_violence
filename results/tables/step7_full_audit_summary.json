@@ -1,0 +1,308 @@
+{
+  "n_full": 8239,
+  "minor_victims_audit": {
+    "raw_llm_tagged": 979,
+    "categories": {
+      "false_positive_single_adult_victim": 700,
+      "ambiguous_other_rel_or_multi": 76,
+      "confirmed_child_relation": 153,
+      "confirmed_minor_in_text_multi_or_other": 36,
+      "adult_rel_but_minor_text": 14
+    },
+    "confirmed_minor_victims": 203,
+    "confirmed_pct": 2.46,
+    "false_positives_witness_confusion": 700,
+    "ambiguous": 76
+  },
+  "art_58_audit": {
+    "operative_part_hits": 6,
+    "coded_as": {
+      "позбавлення_волі": 3,
+      "обмеження_волі": 2,
+      "штраф_ст_69": 1
+    },
+    "sample_ids": [
+      "140900432",
+      "134913315",
+      "131565110",
+      "129079316",
+      "126650018",
+      "112477426"
+    ]
+  },
+  "military_56_unemployed_audit": {
+    "text_says_both_unemployed_and_military": 17,
+    "no_active_service_marker": 28,
+    "llm_error_active_military_not_unemployed": 11
+  },
+  "table2_recalculated": {
+    "all_years_active_mil": {
+      "n": 362,
+      "community_service": 9.39,
+      "probation_supervision": 27.9,
+      "imprisonment_126_1": 34.25,
+      "real_imprisonment_final": 13.54,
+      "art_75": 35.36,
+      "art_91_1": 44.48,
+      "reconciliation_agreement": 9.39,
+      "phys_in_facts_post": 50.0,
+      "cumulation_70_71": 26.52
+    },
+    "all_years_veterans": {
+      "n": 250,
+      "community_service": 34.0,
+      "probation_supervision": 24.4,
+      "imprisonment_126_1": 16.4,
+      "real_imprisonment_final": 6.4,
+      "art_75": 23.2,
+      "art_91_1": 38.8,
+      "reconciliation_agreement": 16.4,
+      "phys_in_facts_post": 43.2,
+      "cumulation_70_71": 19.6
+    },
+    "all_years_civilians": {
+      "n": 7491,
+      "community_service": 37.58,
+      "probation_supervision": 15.35,
+      "imprisonment_126_1": 18.96,
+      "real_imprisonment_final": 7.26,
+      "art_75": 26.0,
+      "art_91_1": 29.78,
+      "reconciliation_agreement": 22.59,
+      "phys_in_facts_post": 43.19,
+      "cumulation_70_71": 16.51
+    },
+    "year_weighted_civilians": {
+      "community_service": 22.54,
+      "probation_supervision": 35.51,
+      "imprisonment_126_1": 20.77,
+      "real_imprisonment_final": 9.02,
+      "art_75": 22.82,
+      "art_91_1": 57.36,
+      "reconciliation_agreement": 17.96,
+      "phys_in_facts_post": 50.69,
+      "cumulation_70_71": 20.0
+    },
+    "2024_2026_active_mil": {
+      "n": 320,
+      "community_service": 6.88,
+      "probation_supervision": 31.56,
+      "imprisonment_126_1": 35.31,
+      "real_imprisonment_final": 15.0,
+      "art_75": 35.0,
+      "art_91_1": 48.12,
+      "reconciliation_agreement": 8.44,
+      "phys_in_facts_post": 52.19,
+      "cumulation_70_71": 27.81
+    },
+    "2024_2026_veterans": {
+      "n": 132,
+      "community_service": 19.7,
+      "probation_supervision": 46.21,
+      "imprisonment_126_1": 15.15,
+      "real_imprisonment_final": 6.82,
+      "art_75": 18.94,
+      "art_91_1": 60.61,
+      "reconciliation_agreement": 9.09,
+      "phys_in_facts_post": 43.94,
+      "cumulation_70_71": 21.97
+    },
+    "2024_2026_civilians": {
+      "n": 3236,
+      "community_service": 22.13,
+      "probation_supervision": 35.54,
+      "imprisonment_126_1": 21.23,
+      "real_imprisonment_final": 9.02,
+      "art_75": 23.7,
+      "art_91_1": 59.18,
+      "reconciliation_agreement": 17.55,
+      "phys_in_facts_post": 50.62,
+      "cumulation_70_71": 19.99
+    },
+    "2024_2026_no_cumul_active_mil": {
+      "n": 231,
+      "community_service": 8.66,
+      "probation_supervision": 38.1,
+      "imprisonment_126_1": 25.54,
+      "real_imprisonment_final": 1.73,
+      "art_75": 42.42,
+      "art_91_1": 56.71,
+      "reconciliation_agreement": 9.96,
+      "phys_in_facts_post": 48.05,
+      "cumulation_70_71": 0.0
+    },
+    "2024_2026_no_cumul_veterans": {
+      "n": 103,
+      "community_service": 24.27,
+      "probation_supervision": 55.34,
+      "imprisonment_126_1": 7.77,
+      "real_imprisonment_final": 0.97,
+      "art_75": 16.5,
+      "art_91_1": 66.02,
+      "reconciliation_agreement": 9.71,
+      "phys_in_facts_post": 40.78,
+      "cumulation_70_71": 0.0
+    },
+    "2024_2026_no_cumul_civilians": {
+      "n": 2589,
+      "community_service": 26.07,
+      "probation_supervision": 40.17,
+      "imprisonment_126_1": 16.34,
+      "real_imprisonment_final": 2.59,
+      "art_75": 26.26,
+      "art_91_1": 65.08,
+      "reconciliation_agreement": 20.16,
+      "phys_in_facts_post": 48.55,
+      "cumulation_70_71": 0.0
+    },
+    "veterans_profile": {
+      "disability_2526_vet_pct": 37.36,
+      "disability_2526_civ_pct": 9.63,
+      "mother_victim_vet_pct": 33.6,
+      "mother_victim_civ_pct": 26.82
+    },
+    "yearly_mil_vet_shares": {
+      "2019": {
+        "n": 161,
+        "active_mil_pct": 0.0,
+        "vet_pct": 1.24
+      },
+      "2020": {
+        "n": 699,
+        "active_mil_pct": 0.0,
+        "vet_pct": 3.43
+      },
+      "2021": {
+        "n": 1183,
+        "active_mil_pct": 0.51,
+        "vet_pct": 2.96
+      },
+      "2022": {
+        "n": 939,
+        "active_mil_pct": 1.49,
+        "vet_pct": 2.66
+      },
+      "2023": {
+        "n": 1504,
+        "active_mil_pct": 1.46,
+        "vet_pct": 2.13
+      },
+      "2024": {
+        "n": 1573,
+        "active_mil_pct": 5.59,
+        "vet_pct": 2.61
+      },
+      "2025": {
+        "n": 1312,
+        "active_mil_pct": 10.21,
+        "vet_pct": 3.66
+      },
+      "2026": {
+        "n": 868,
+        "active_mil_pct": 11.29,
+        "vet_pct": 4.95
+      }
+    },
+    "logit_mil_art91_2024_2026": {
+      "beta": -0.6194,
+      "se": 0.1285,
+      "OR": 0.538,
+      "CI95_low": 0.418,
+      "CI95_high": 0.692
+    }
+  },
+  "mothers_vs_partners": {
+    "mothers_profile": {
+      "n": 2183,
+      "unmarried_pct_all": 67.1,
+      "unmarried_pct_known": 77.0,
+      "unemployed_pct_all": 88.3,
+      "unemployed_pct_known": 90.6,
+      "prior_conv_pct": 33.5,
+      "narcologist_pct": 16.5,
+      "cohabitation_pct_known": 99.0,
+      "reconciled_or_lenient_pct_known": 58.4,
+      "real_imp_pct": 10.8
+    },
+    "partners_profile": {
+      "n": 4816,
+      "unmarried_pct_all": 33.5,
+      "unmarried_pct_known": 36.3,
+      "unemployed_pct_all": 72.4,
+      "unemployed_pct_known": 76.1,
+      "prior_conv_pct": 23.5,
+      "narcologist_pct": 5.8,
+      "cohabitation_pct_known": 94.5,
+      "reconciled_or_lenient_pct_known": 65.9,
+      "real_imp_pct": 5.4
+    },
+    "elderly_mothers_lenient_pct_known": 50.6,
+    "2025_2026_cohab_non_custodial_mothers_n": 372,
+    "2025_2026_no_separation_measure_n": 335,
+    "2025_2026_no_separation_measure_pct": 90.1,
+    "logit_real_imprisonment_mother": {
+      "beta": 0.5612,
+      "se": 0.111,
+      "OR": 1.753,
+      "CI95_low": 1.41,
+      "CI95_high": 2.179
+    },
+    "logit_separation_measures_mother": {
+      "beta": -0.4455,
+      "se": 0.124,
+      "OR": 0.641,
+      "CI95_low": 0.502,
+      "CI95_high": 0.817
+    }
+  },
+  "bodily_injury_trend": {
+    "2019": {
+      "n": 161,
+      "injuries_pct": 6.2,
+      "sme_pct": 5.0,
+      "conc_125_126_pct": 3.1
+    },
+    "2020": {
+      "n": 699,
+      "injuries_pct": 7.4,
+      "sme_pct": 3.3,
+      "conc_125_126_pct": 3.0
+    },
+    "2021": {
+      "n": 1183,
+      "injuries_pct": 8.4,
+      "sme_pct": 4.8,
+      "conc_125_126_pct": 3.3
+    },
+    "2022": {
+      "n": 939,
+      "injuries_pct": 7.3,
+      "sme_pct": 3.5,
+      "conc_125_126_pct": 2.4
+    },
+    "2023": {
+      "n": 1504,
+      "injuries_pct": 7.6,
+      "sme_pct": 3.4,
+      "conc_125_126_pct": 2.2
+    },
+    "2024": {
+      "n": 1573,
+      "injuries_pct": 11.4,
+      "sme_pct": 5.7,
+      "conc_125_126_pct": 2.1
+    },
+    "2025": {
+      "n": 1312,
+      "injuries_pct": 19.7,
+      "sme_pct": 8.7,
+      "conc_125_126_pct": 3.2
+    },
+    "2026": {
+      "n": 868,
+      "injuries_pct": 25.2,
+      "sme_pct": 10.6,
+      "conc_125_126_pct": 2.5
+    }
+  }
+}

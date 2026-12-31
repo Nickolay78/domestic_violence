@@ -1,0 +1,980 @@
+﻿doc_id,victims_count,victim_relations,children_present_or_witnessed,audit_category
+142137517,1,дружина,True,false_positive_single_adult_victim
+142188775,2,співмешканка,True,ambiguous_other_rel_or_multi
+141953470,2,співмешканка; син,True,confirmed_child_relation
+141926959,1,колишня_дружина,True,false_positive_single_adult_victim
+141897092,2,колишня_дружина; син,True,confirmed_child_relation
+141851993,3,дружина; дочка; син,True,confirmed_child_relation
+141760709,1,колишня_дружина,True,false_positive_single_adult_victim
+141653944,2,співмешканка; інший_родич,True,ambiguous_other_rel_or_multi
+141637692,1,дружина,True,false_positive_single_adult_victim
+141608837,2,дочка,True,confirmed_child_relation
+141764596,1,батько,True,false_positive_single_adult_victim
+141248065,2,колишня_дружина,True,confirmed_minor_in_text_multi_or_other
+141221492,1,співмешканка,True,false_positive_single_adult_victim
+140654020,1,співмешканка,True,false_positive_single_adult_victim
+140517665,1,колишня_дружина,True,false_positive_single_adult_victim
+140367295,2,батько; інший_родич,True,ambiguous_other_rel_or_multi
+140324588,1,дружина,True,false_positive_single_adult_victim
+140290451,1,сестра_брат,True,ambiguous_other_rel_or_multi
+140241220,1,син,True,confirmed_child_relation
+140138310,1,дружина,True,false_positive_single_adult_victim
+140135891,2,колишня_дружина; інший_родич,True,ambiguous_other_rel_or_multi
+139682837,2,колишня_дружина; дочка,True,confirmed_child_relation
+139282200,3,співмешканка; дочка; син,True,confirmed_child_relation
+139236571,1,дочка,True,confirmed_child_relation
+138931277,1,колишня_дружина,True,false_positive_single_adult_victim
+138928293,1,колишня_дружина,True,false_positive_single_adult_victim
+138736409,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+138412279,2,співмешканка; інший_родич,True,confirmed_minor_in_text_multi_or_other
+138410229,1,колишня_дружина,True,false_positive_single_adult_victim
+138984607,2,дружина; син,True,confirmed_child_relation
+138267329,1,інший_родич,True,ambiguous_other_rel_or_multi
+138081702,2,дочка; дружина,True,confirmed_child_relation
+137895602,1,співмешканка,True,adult_rel_but_minor_text
+137845486,1,колишня_дружина,True,false_positive_single_adult_victim
+137821376,2,співмешканка,True,confirmed_minor_in_text_multi_or_other
+137754996,1,колишня_дружина,True,false_positive_single_adult_victim
+137480330,3,співмешканка; інший_родич,True,confirmed_minor_in_text_multi_or_other
+137479593,1,співмешканка,True,false_positive_single_adult_victim
+137576233,1,дочка,True,confirmed_child_relation
+137370350,1,дружина,True,false_positive_single_adult_victim
+137350032,2,мати; син,True,confirmed_child_relation
+137274632,1,мати,True,false_positive_single_adult_victim
+137179648,1,син,True,confirmed_child_relation
+137149524,1,дружина,True,adult_rel_but_minor_text
+137133144,4,співмешканка; дочка; син,True,confirmed_child_relation
+137094763,1,співмешканка,True,false_positive_single_adult_victim
+137090982,1,колишня_дружина,True,false_positive_single_adult_victim
+136958416,1,дружина,True,false_positive_single_adult_victim
+136772612,1,колишня_дружина,True,false_positive_single_adult_victim
+136733482,1,дружина,True,false_positive_single_adult_victim
+136601008,1,співмешканка,True,false_positive_single_adult_victim
+136549013,1,інший_родич,False,ambiguous_other_rel_or_multi
+136473797,2,дружина; дочка,True,confirmed_child_relation
+136362898,1,інший_родич,False,confirmed_minor_in_text_multi_or_other
+136077704,1,колишня_дружина,True,false_positive_single_adult_victim
+136026831,1,дружина,True,false_positive_single_adult_victim
+135977587,3,дружина; дочка; син,True,confirmed_child_relation
+135845366,1,співмешканка,True,false_positive_single_adult_victim
+135601696,2,співмешканка,True,confirmed_minor_in_text_multi_or_other
+135571565,2,мати; інший_родич,True,confirmed_minor_in_text_multi_or_other
+135513087,1,колишня_дружина,True,false_positive_single_adult_victim
+135491071,2,дружина; дочка,True,confirmed_child_relation
+135483901,1,дружина,True,false_positive_single_adult_victim
+135763782,2,дружина; дочка,True,confirmed_child_relation
+135541895,1,мати,True,adult_rel_but_minor_text
+135419244,1,дружина,True,false_positive_single_adult_victim
+135359839,2,колишня_дружина; дочка,True,confirmed_child_relation
+135312338,1,співмешканка,True,false_positive_single_adult_victim
+135400751,1,дружина,True,false_positive_single_adult_victim
+135208960,2,мати,True,ambiguous_other_rel_or_multi
+135202746,1,співмешканка,True,false_positive_single_adult_victim
+135162641,1,колишня_дружина,True,false_positive_single_adult_victim
+135157947,1,колишня_дружина,True,false_positive_single_adult_victim
+135157235,1,дружина,True,false_positive_single_adult_victim
+135171172,1,дружина,True,false_positive_single_adult_victim
+135043356,1,син,True,confirmed_child_relation
+135002282,1,дружина,True,adult_rel_but_minor_text
+134814054,1,дочка,True,confirmed_child_relation
+134794024,2,співмешканка; мати,True,ambiguous_other_rel_or_multi
+134739884,1,співмешканка,True,false_positive_single_adult_victim
+134711563,2,колишня_дружина; син,True,confirmed_child_relation
+134607693,1,співмешканка,True,false_positive_single_adult_victim
+134501174,1,співмешканка,True,false_positive_single_adult_victim
+134462894,3,колишня_дружина,True,confirmed_minor_in_text_multi_or_other
+134461652,1,співмешканка,True,false_positive_single_adult_victim
+134413779,1,колишня_дружина,True,false_positive_single_adult_victim
+134411168,2,співмешканка; інший_родич,True,ambiguous_other_rel_or_multi
+134350872,1,дружина,True,false_positive_single_adult_victim
+138423254,1,дружина,True,false_positive_single_adult_victim
+134271132,1,співмешканка,True,false_positive_single_adult_victim
+134164297,1,дружина,True,false_positive_single_adult_victim
+134181219,2,співмешканка; дочка,True,confirmed_child_relation
+134325527,1,дружина,True,adult_rel_but_minor_text
+134366134,2,дружина; дочка,True,confirmed_child_relation
+133934310,1,дружина,True,false_positive_single_adult_victim
+133893487,1,дружина,True,false_positive_single_adult_victim
+133925884,1,колишня_дружина,True,adult_rel_but_minor_text
+133786556,3,співмешканка; син; дочка,True,confirmed_child_relation
+133804083,1,колишня_дружина,True,false_positive_single_adult_victim
+133771887,1,співмешканка,True,false_positive_single_adult_victim
+133653919,1,співмешканка,True,false_positive_single_adult_victim
+133557558,1,співмешканка,True,false_positive_single_adult_victim
+133493956,2,дружина; дочка,True,confirmed_child_relation
+133545464,1,мати,True,false_positive_single_adult_victim
+133484969,2,дружина; дочка,True,confirmed_child_relation
+133266218,1,співмешканка,True,false_positive_single_adult_victim
+132920039,1,співмешканка,True,false_positive_single_adult_victim
+132968506,2,дочка; син,True,confirmed_child_relation
+132771231,1,дружина,True,false_positive_single_adult_victim
+132711897,1,дружина,True,false_positive_single_adult_victim
+132615439,1,колишня_дружина,True,false_positive_single_adult_victim
+132474231,1,дочка,True,confirmed_child_relation
+132424419,2,мати; син,True,confirmed_child_relation
+132342510,1,співмешканка,True,false_positive_single_adult_victim
+132308296,1,співмешканка,True,false_positive_single_adult_victim
+132264853,1,співмешканка,True,false_positive_single_adult_victim
+132219105,1,дружина,True,false_positive_single_adult_victim
+132218764,1,співмешканка,True,false_positive_single_adult_victim
+132167882,2,дружина; дочка,True,confirmed_child_relation
+132134933,1,дружина,True,false_positive_single_adult_victim
+132074520,2,інший_родич; син,True,confirmed_child_relation
+132085455,1,дружина,True,false_positive_single_adult_victim
+131998008,1,співмешканка,True,false_positive_single_adult_victim
+131964344,2,співмешканка; інший_родич,True,ambiguous_other_rel_or_multi
+131938442,1,дружина,True,false_positive_single_adult_victim
+131950840,1,дружина,True,adult_rel_but_minor_text
+131825173,1,співмешканка,True,false_positive_single_adult_victim
+131941131,2,співмешканка; дочка,True,confirmed_child_relation
+131813178,1,співмешканка,True,false_positive_single_adult_victim
+131751024,1,колишня_дружина,True,false_positive_single_adult_victim
+131711054,3,колишня_дружина; дочка,True,confirmed_child_relation
+131704028,1,колишня_дружина,True,adult_rel_but_minor_text
+131582897,1,співмешканка,True,false_positive_single_adult_victim
+131249035,4,дружина; дочка; син,True,confirmed_child_relation
+131197775,1,дружина,True,false_positive_single_adult_victim
+131076921,1,мати,True,false_positive_single_adult_victim
+130913362,1,інший_родич,False,confirmed_minor_in_text_multi_or_other
+130860624,1,інший_родич,True,ambiguous_other_rel_or_multi
+130828948,1,співмешканка,True,false_positive_single_adult_victim
+130895833,1,дочка,True,confirmed_child_relation
+130827871,3,дружина; дочка,True,confirmed_child_relation
+130608735,1,дружина,True,false_positive_single_adult_victim
+130534400,1,мати,True,false_positive_single_adult_victim
+130523910,1,дружина,True,false_positive_single_adult_victim
+130517420,1,мати,True,false_positive_single_adult_victim
+130499362,1,співмешканка,True,false_positive_single_adult_victim
+130481173,1,співмешканка,True,false_positive_single_adult_victim
+130465207,4,колишня_дружина; дочка; син,True,confirmed_child_relation
+130592126,1,співмешканка,True,false_positive_single_adult_victim
+130443382,2,співмешканка; син,True,confirmed_child_relation
+130397555,1,співмешканка,True,false_positive_single_adult_victim
+130247326,1,співмешканка,True,false_positive_single_adult_victim
+129986210,1,співмешканка,True,adult_rel_but_minor_text
+129923569,1,мати,True,false_positive_single_adult_victim
+129792298,2,мати; син,True,confirmed_child_relation
+129769447,1,дружина,True,false_positive_single_adult_victim
+129745863,1,сестра_брат,True,ambiguous_other_rel_or_multi
+129746621,1,дружина,True,false_positive_single_adult_victim
+129709126,1,співмешканка,True,false_positive_single_adult_victim
+129704455,1,дружина,True,false_positive_single_adult_victim
+129642112,1,колишня_дружина,True,false_positive_single_adult_victim
+129570366,2,колишня_дружина; дочка,True,confirmed_child_relation
+129498721,1,дружина,True,false_positive_single_adult_victim
+129412517,1,співмешканка,True,false_positive_single_adult_victim
+129365609,1,дружина,True,false_positive_single_adult_victim
+129364912,1,дочка,False,confirmed_child_relation
+129352974,2,співмешканка; інший_родич,True,confirmed_minor_in_text_multi_or_other
+129248608,2,колишня_дружина; дочка,True,confirmed_child_relation
+129178472,1,син,True,confirmed_child_relation
+129335617,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+129091131,2,колишня_дружина; дочка,True,confirmed_child_relation
+129212015,1,мати,False,false_positive_single_adult_victim
+128989652,1,співмешканка,True,false_positive_single_adult_victim
+128876093,1,дружина,True,false_positive_single_adult_victim
+128731121,1,колишня_дружина,True,false_positive_single_adult_victim
+128622840,1,колишня_дружина,True,false_positive_single_adult_victim
+128596764,2,співмешканка; колишня_дружина,True,ambiguous_other_rel_or_multi
+128530748,2,сестра_брат,True,ambiguous_other_rel_or_multi
+128516378,1,інший_родич,False,ambiguous_other_rel_or_multi
+128610725,1,співмешканка,True,false_positive_single_adult_victim
+128456261,2,співмешканка; син,True,confirmed_child_relation
+128457171,1,син,True,confirmed_child_relation
+128408341,1,дружина,True,false_positive_single_adult_victim
+128385071,2,співмешканка; мати,True,ambiguous_other_rel_or_multi
+128363516,1,колишня_дружина,True,false_positive_single_adult_victim
+128058186,3,співмешканка; мати; батько,True,ambiguous_other_rel_or_multi
+127990642,2,співмешканка,True,confirmed_minor_in_text_multi_or_other
+127780376,1,дружина,True,false_positive_single_adult_victim
+127687834,4,дружина; інший_родич,True,confirmed_minor_in_text_multi_or_other
+127684660,1,співмешканка,True,false_positive_single_adult_victim
+127633625,1,батько,True,false_positive_single_adult_victim
+127594622,1,співмешканка,True,false_positive_single_adult_victim
+127492889,3,дружина,True,confirmed_minor_in_text_multi_or_other
+127501053,1,співмешканка,True,false_positive_single_adult_victim
+127464339,1,колишня_дружина,True,false_positive_single_adult_victim
+127446880,1,мати,True,false_positive_single_adult_victim
+127543572,5,дружина; інший_родич,True,confirmed_minor_in_text_multi_or_other
+127360946,1,дружина,True,false_positive_single_adult_victim
+127359609,2,сестра_брат,True,confirmed_minor_in_text_multi_or_other
+127318022,3,дружина; дочка,True,confirmed_child_relation
+127274613,1,колишня_дружина,True,false_positive_single_adult_victim
+127259142,1,співмешканка,True,false_positive_single_adult_victim
+127222240,1,співмешканка,True,false_positive_single_adult_victim
+127214657,2,співмешканка; син,True,confirmed_child_relation
+127208141,1,дружина,True,false_positive_single_adult_victim
+127205575,1,співмешканка,True,false_positive_single_adult_victim
+127205173,1,дружина,True,false_positive_single_adult_victim
+127205544,1,син,True,confirmed_child_relation
+127123040,1,співмешканка,True,false_positive_single_adult_victim
+127081442,2,дружина; син,True,confirmed_child_relation
+127035967,1,колишня_дружина,True,false_positive_single_adult_victim
+126998707,1,дружина,True,false_positive_single_adult_victim
+127028335,1,співмешканка,True,false_positive_single_adult_victim
+126980805,1,сестра_брат,True,ambiguous_other_rel_or_multi
+126645823,1,мати,False,false_positive_single_adult_victim
+126619155,1,дружина,True,false_positive_single_adult_victim
+126613320,1,співмешканка,True,false_positive_single_adult_victim
+126572329,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+126565092,2,дружина; дочка,True,confirmed_child_relation
+126524891,1,співмешканка,True,false_positive_single_adult_victim
+126806880,1,дружина,True,adult_rel_but_minor_text
+126463301,1,дружина,True,false_positive_single_adult_victim
+126458670,1,співмешканка,True,false_positive_single_adult_victim
+126456669,1,дружина,True,false_positive_single_adult_victim
+126334488,1,колишня_дружина,True,false_positive_single_adult_victim
+126251484,1,колишня_дружина,True,false_positive_single_adult_victim
+126213090,1,дружина,True,false_positive_single_adult_victim
+126151308,1,колишня_дружина,True,false_positive_single_adult_victim
+126041436,1,дружина,True,false_positive_single_adult_victim
+126015266,2,дочка,True,confirmed_child_relation
+126022487,2,співмешканка; син,True,confirmed_child_relation
+125975138,1,співмешканка,True,false_positive_single_adult_victim
+125994041,1,дружина,True,false_positive_single_adult_victim
+125978189,1,співмешканка,True,false_positive_single_adult_victim
+125938736,1,дружина,True,false_positive_single_adult_victim
+125902277,1,співмешканка,True,false_positive_single_adult_victim
+125868694,2,дружина; інший_родич,True,ambiguous_other_rel_or_multi
+125840909,1,співмешканка,True,false_positive_single_adult_victim
+125810040,1,колишня_дружина,True,false_positive_single_adult_victim
+125809571,1,співмешканка,True,false_positive_single_adult_victim
+125799727,2,співмешканка; син,True,confirmed_child_relation
+125743975,2,дружина; дочка,True,confirmed_child_relation
+125641459,1,дружина,True,false_positive_single_adult_victim
+125582995,1,дружина,True,false_positive_single_adult_victim
+125570900,1,колишня_дружина,True,false_positive_single_adult_victim
+125556011,1,дружина,False,false_positive_single_adult_victim
+125491561,1,дочка,True,confirmed_child_relation
+125516627,3,колишня_дружина,True,ambiguous_other_rel_or_multi
+125463659,2,колишня_дружина; дочка,True,confirmed_child_relation
+125452575,1,дружина,True,false_positive_single_adult_victim
+125454314,1,колишня_дружина,True,false_positive_single_adult_victim
+125454852,1,дружина,True,false_positive_single_adult_victim
+125381856,1,дружина,True,false_positive_single_adult_victim
+125351336,2,дружина,True,confirmed_minor_in_text_multi_or_other
+125325648,1,колишня_дружина,True,false_positive_single_adult_victim
+125293516,2,дружина; син,True,confirmed_child_relation
+125300098,1,чоловік_або_колишній,True,ambiguous_other_rel_or_multi
+125189848,1,співмешканка,True,false_positive_single_adult_victim
+125135253,1,співмешканка,True,false_positive_single_adult_victim
+125135268,1,дочка,True,confirmed_child_relation
+124934678,1,колишня_дружина,True,false_positive_single_adult_victim
+124892578,1,співмешканка,True,false_positive_single_adult_victim
+124819013,1,співмешканка,True,false_positive_single_adult_victim
+124795769,1,син,True,confirmed_child_relation
+124785875,1,дочка,True,confirmed_child_relation
+124800814,2,дружина; син,True,confirmed_child_relation
+124800536,1,колишня_дружина,True,false_positive_single_adult_victim
+124715520,1,дружина,True,false_positive_single_adult_victim
+124692115,1,дружина,True,false_positive_single_adult_victim
+124692229,1,співмешканка,True,false_positive_single_adult_victim
+124666485,1,дружина,True,false_positive_single_adult_victim
+124630625,1,дружина,True,false_positive_single_adult_victim
+124602650,1,колишня_дружина,True,false_positive_single_adult_victim
+124546784,1,дружина,True,false_positive_single_adult_victim
+124530464,1,співмешканка,True,false_positive_single_adult_victim
+124597801,1,співмешканка,True,false_positive_single_adult_victim
+124476306,1,колишня_дружина,True,false_positive_single_adult_victim
+124456758,1,дружина,True,false_positive_single_adult_victim
+124461137,1,дочка,True,confirmed_child_relation
+124405480,1,колишня_дружина,True,false_positive_single_adult_victim
+124386027,1,колишня_дружина,True,false_positive_single_adult_victim
+124305323,4,колишня_дружина; дочка; син,True,confirmed_child_relation
+124813380,1,дружина,True,false_positive_single_adult_victim
+124269269,2,мати; сестра_брат,True,ambiguous_other_rel_or_multi
+124224497,6,дружина,True,confirmed_minor_in_text_multi_or_other
+124186866,1,колишня_дружина; дружина,True,false_positive_single_adult_victim
+124141378,5,колишня_дружина; дочка; син,True,confirmed_child_relation
+124094771,1,колишня_дружина,True,false_positive_single_adult_victim
+124031434,1,співмешканка,True,false_positive_single_adult_victim
+123897699,1,співмешканка,True,false_positive_single_adult_victim
+123847014,1,мати,True,false_positive_single_adult_victim
+123845739,1,співмешканка,True,false_positive_single_adult_victim
+123798413,1,співмешканка; колишня_дружина,True,false_positive_single_adult_victim
+123742729,5,дружина; дочка; син,True,confirmed_child_relation
+123738257,1,дружина,True,false_positive_single_adult_victim
+123709026,1,колишня_дружина,True,false_positive_single_adult_victim
+123638288,1,колишня_дружина,True,false_positive_single_adult_victim
+123622411,1,сестра_брат,True,ambiguous_other_rel_or_multi
+124204184,1,дружина,True,false_positive_single_adult_victim
+123560515,1,дружина,True,false_positive_single_adult_victim
+123594787,1,співмешканка,False,false_positive_single_adult_victim
+124204185,2,дружина,True,confirmed_minor_in_text_multi_or_other
+123497722,3,сестра_брат; інший_родич,True,confirmed_minor_in_text_multi_or_other
+123433843,1,дружина,True,false_positive_single_adult_victim
+123387315,1,син,True,confirmed_child_relation
+123471348,1,дружина,True,false_positive_single_adult_victim
+123401812,1,дружина,True,false_positive_single_adult_victim
+123371749,1,інший_родич,False,confirmed_minor_in_text_multi_or_other
+123295931,1,дружина,True,false_positive_single_adult_victim
+123291086,3,дружина; дочка; син,True,confirmed_child_relation
+123249658,1,колишня_дружина,True,false_positive_single_adult_victim
+123229538,1,дружина,True,false_positive_single_adult_victim
+123150652,1,дружина,True,false_positive_single_adult_victim
+122996817,1,дружина,True,false_positive_single_adult_victim
+122976647,1,дружина,True,false_positive_single_adult_victim
+122969358,1,співмешканка,True,false_positive_single_adult_victim
+122945852,2,дружина; дочка,True,confirmed_child_relation
+123062663,2,співмешканка; син,True,confirmed_child_relation
+122831412,1,співмешканка,True,false_positive_single_adult_victim
+122736506,2,співмешканка; син,True,confirmed_child_relation
+122706227,1,співмешканка,True,false_positive_single_adult_victim
+122669702,3,колишня_дружина; дочка; син,True,confirmed_child_relation
+122631554,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+122626212,3,дружина; дочка,True,confirmed_child_relation
+122626383,2,сестра_брат; інший_родич,True,confirmed_minor_in_text_multi_or_other
+122615192,2,співмешканка; інший_родич,True,ambiguous_other_rel_or_multi
+122602171,1,дружина,True,false_positive_single_adult_victim
+122574006,1,співмешканка,True,false_positive_single_adult_victim
+122467931,1,співмешканка,True,false_positive_single_adult_victim
+122339659,1,дружина,True,false_positive_single_adult_victim
+122335380,1,колишня_дружина,True,false_positive_single_adult_victim
+122321849,1,співмешканка,True,false_positive_single_adult_victim
+122296871,1,співмешканка,True,false_positive_single_adult_victim
+122313354,1,співмешканка,True,false_positive_single_adult_victim
+122245514,1,дружина,True,false_positive_single_adult_victim
+122210631,1,дружина,True,false_positive_single_adult_victim
+122274218,2,співмешканка; дочка,False,confirmed_child_relation
+121947177,1,дружина,True,false_positive_single_adult_victim
+121945037,3,інший_родич; співмешканка; син,True,confirmed_child_relation
+121861334,1,співмешканка,True,false_positive_single_adult_victim
+121856249,1,дружина,True,false_positive_single_adult_victim
+121850919,2,дружина; дочка,True,confirmed_child_relation
+121827095,1,дружина,True,false_positive_single_adult_victim
+121749249,1,співмешканка,True,false_positive_single_adult_victim
+121579139,1,дружина,True,false_positive_single_adult_victim
+121562951,1,дружина,True,false_positive_single_adult_victim
+121487459,1,співмешканка,True,false_positive_single_adult_victim
+121464942,2,дружина; дочка,True,confirmed_child_relation
+121376726,1,дружина,True,false_positive_single_adult_victim
+121375979,1,дочка,True,confirmed_child_relation
+121336126,1,колишня_дружина,True,false_positive_single_adult_victim
+121270121,2,колишня_дружина; дочка,True,confirmed_child_relation
+121256633,2,співмешканка; інший_родич,True,confirmed_minor_in_text_multi_or_other
+121246164,1,співмешканка,True,false_positive_single_adult_victim
+121279973,1,співмешканка,True,false_positive_single_adult_victim
+121195358,1,колишня_дружина,True,false_positive_single_adult_victim
+121147406,1,співмешканка,True,false_positive_single_adult_victim
+121116102,1,співмешканка,True,false_positive_single_adult_victim
+121079567,2,дружина; дочка,True,confirmed_child_relation
+121050344,1,колишня_дружина,True,false_positive_single_adult_victim
+121015924,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+120988552,1,співмешканка,True,false_positive_single_adult_victim
+120985974,1,колишня_дружина,True,false_positive_single_adult_victim
+120970374,1,інший_родич,False,confirmed_minor_in_text_multi_or_other
+120761482,1,інший_родич,True,ambiguous_other_rel_or_multi
+120742184,2,колишня_дружина,True,ambiguous_other_rel_or_multi
+120741578,1,дружина,True,false_positive_single_adult_victim
+120721841,1,мати,True,false_positive_single_adult_victim
+120699605,1,співмешканка,True,false_positive_single_adult_victim
+120758608,1,співмешканка,True,false_positive_single_adult_victim
+120665704,1,співмешканка,True,false_positive_single_adult_victim
+120757570,1,співмешканка,True,false_positive_single_adult_victim
+120523947,1,співмешканка,True,false_positive_single_adult_victim
+120451237,2,співмешканка,True,ambiguous_other_rel_or_multi
+120287953,1,співмешканка,True,false_positive_single_adult_victim
+120233107,1,колишня_дружина,True,false_positive_single_adult_victim
+120189141,1,співмешканка,True,false_positive_single_adult_victim
+120179720,2,мати; інший_родич,True,confirmed_minor_in_text_multi_or_other
+120171565,1,батько,True,false_positive_single_adult_victim
+120144917,1,дружина,True,false_positive_single_adult_victim
+120097538,1,співмешканка,True,false_positive_single_adult_victim
+120016739,1,син,True,confirmed_child_relation
+120021063,1,співмешканка,True,false_positive_single_adult_victim
+121105385,2,мати; сестра_брат,True,ambiguous_other_rel_or_multi
+119914500,3,дружина; дочка; син,True,confirmed_child_relation
+119808881,2,співмешканка; дочка,True,confirmed_child_relation
+119787468,1,дочка,True,confirmed_child_relation
+119761770,1,дружина,True,false_positive_single_adult_victim
+119734430,1,дружина,True,false_positive_single_adult_victim
+119664006,1,колишня_дружина,True,false_positive_single_adult_victim
+120734534,1,співмешканка,True,false_positive_single_adult_victim
+119643880,1,колишня_дружина,True,false_positive_single_adult_victim
+119599413,1,співмешканка,True,false_positive_single_adult_victim
+119756974,1,співмешканка,True,false_positive_single_adult_victim
+119583846,2,співмешканка; син,True,confirmed_child_relation
+119574473,1,співмешканка,True,false_positive_single_adult_victim
+119915640,1,дружина,True,false_positive_single_adult_victim
+119475471,3,мати; син,True,confirmed_child_relation
+119424353,1,співмешканка,True,false_positive_single_adult_victim
+119410539,2,колишня_дружина; дочка,True,confirmed_child_relation
+119406128,1,дружина,True,false_positive_single_adult_victim
+119441848,3,співмешканка; дочка; син,True,confirmed_child_relation
+119395273,1,колишня_дружина,True,false_positive_single_adult_victim
+119347706,1,дружина,True,false_positive_single_adult_victim
+119322958,1,мати,True,false_positive_single_adult_victim
+119184168,1,співмешканка,True,false_positive_single_adult_victim
+119638467,1,співмешканка,True,false_positive_single_adult_victim
+119180587,1,співмешканка,True,false_positive_single_adult_victim
+119106641,1,співмешканка,True,false_positive_single_adult_victim
+119037914,1,співмешканка; дружина,True,false_positive_single_adult_victim
+119103892,1,дружина,True,false_positive_single_adult_victim
+118951842,1,колишня_дружина,True,false_positive_single_adult_victim
+118924013,1,дружина,True,false_positive_single_adult_victim
+118850821,1,дружина,True,false_positive_single_adult_victim
+118774390,1,співмешканка,True,false_positive_single_adult_victim
+118722920,1,дружина,True,false_positive_single_adult_victim
+118724951,1,дружина,True,false_positive_single_adult_victim
+118652016,1,дружина,True,false_positive_single_adult_victim
+118650931,1,сестра_брат,True,ambiguous_other_rel_or_multi
+118648267,3,співмешканка; інший_родич,True,confirmed_minor_in_text_multi_or_other
+118614049,1,дружина,True,false_positive_single_adult_victim
+118550954,1,співмешканка,True,false_positive_single_adult_victim
+118576992,1,сестра_брат,True,ambiguous_other_rel_or_multi
+118443607,1,дружина,True,adult_rel_but_minor_text
+118454515,1,колишня_дружина,True,false_positive_single_adult_victim
+118438958,1,дружина,True,false_positive_single_adult_victim
+118424401,1,співмешканка,True,false_positive_single_adult_victim
+118420309,1,співмешканка,True,false_positive_single_adult_victim
+118352795,1,дружина,True,false_positive_single_adult_victim
+118276349,1,колишня_дружина,True,false_positive_single_adult_victim
+118248315,5,колишня_дружина; дочка; син; інший_родич,True,confirmed_child_relation
+118182783,1,колишня_дружина,True,false_positive_single_adult_victim
+118157998,1,дружина,True,false_positive_single_adult_victim
+118153050,1,колишня_дружина,True,false_positive_single_adult_victim
+118099461,1,дочка,True,confirmed_child_relation
+118099334,1,співмешканка,True,false_positive_single_adult_victim
+117976726,1,співмешканка,True,false_positive_single_adult_victim
+119439947,1,мати,True,false_positive_single_adult_victim
+117907995,1,дочка,True,confirmed_child_relation
+117903508,1,сестра_брат,True,ambiguous_other_rel_or_multi
+117877041,1,співмешканка,True,false_positive_single_adult_victim
+117819136,1,колишня_дружина,True,false_positive_single_adult_victim
+117776612,1,дружина,True,false_positive_single_adult_victim
+118263702,1,дружина,True,false_positive_single_adult_victim
+117703528,2,дружина; інший_родич,True,ambiguous_other_rel_or_multi
+117681135,1,співмешканка,True,false_positive_single_adult_victim
+117739320,1,дружина,True,false_positive_single_adult_victim
+117634852,1,співмешканка,True,false_positive_single_adult_victim
+117405457,1,дружина,True,false_positive_single_adult_victim
+117303641,1,співмешканка,True,false_positive_single_adult_victim
+117328366,1,дружина,False,false_positive_single_adult_victim
+117309336,1,співмешканка,True,false_positive_single_adult_victim
+117221388,1,співмешканка,True,false_positive_single_adult_victim
+117304528,1,батько,True,false_positive_single_adult_victim
+117179966,2,мати; інший_родич,True,confirmed_minor_in_text_multi_or_other
+117354822,1,дружина,True,false_positive_single_adult_victim
+117128508,1,дружина,True,false_positive_single_adult_victim
+116844923,1,дружина,True,false_positive_single_adult_victim
+116794422,1,співмешканка,True,false_positive_single_adult_victim
+116759390,1,співмешканка,True,false_positive_single_adult_victim
+116511756,1,співмешканка,True,false_positive_single_adult_victim
+116633483,1,дружина,True,false_positive_single_adult_victim
+116466879,3,співмешканка; дочка; син,True,confirmed_child_relation
+116459277,1,колишня_дружина,True,false_positive_single_adult_victim
+116457318,1,інший_родич,True,ambiguous_other_rel_or_multi
+116447422,1,дружина,True,false_positive_single_adult_victim
+116404983,1,колишня_дружина,True,false_positive_single_adult_victim
+116343647,1,колишня_дружина,True,false_positive_single_adult_victim
+116338896,1,інший_родич,True,ambiguous_other_rel_or_multi
+116249321,1,колишня_дружина,True,false_positive_single_adult_victim
+116219627,1,дружина,True,false_positive_single_adult_victim
+116171183,1,співмешканка,True,false_positive_single_adult_victim
+116141144,4,колишня_дружина; син; дочка,True,confirmed_child_relation
+116139659,1,колишня_дружина,True,false_positive_single_adult_victim
+116083274,1,дружина,True,false_positive_single_adult_victim
+115995301,2,мати; інший_родич,True,confirmed_minor_in_text_multi_or_other
+116006622,1,сестра_брат,True,ambiguous_other_rel_or_multi
+115964528,1,дружина,True,false_positive_single_adult_victim
+115895375,1,співмешканка,True,false_positive_single_adult_victim
+115793408,1,дружина,True,false_positive_single_adult_victim
+115765251,1,колишня_дружина; дружина,True,false_positive_single_adult_victim
+115751330,1,дружина,True,false_positive_single_adult_victim
+115778440,1,мати,True,false_positive_single_adult_victim
+115749912,1,дружина,True,false_positive_single_adult_victim
+115652305,1,співмешканка,True,false_positive_single_adult_victim
+115704065,1,дочка,True,confirmed_child_relation
+115493427,1,співмешканка,True,false_positive_single_adult_victim
+115475683,1,колишня_дружина,True,false_positive_single_adult_victim
+115404585,1,мати,True,false_positive_single_adult_victim
+115292746,1,дружина,True,false_positive_single_adult_victim
+115321754,1,дочка,True,confirmed_child_relation
+115249927,1,співмешканка,True,false_positive_single_adult_victim
+115082757,1,співмешканка,True,false_positive_single_adult_victim
+115067091,1,співмешканка,True,false_positive_single_adult_victim
+114963024,1,дружина,True,false_positive_single_adult_victim
+114944618,1,дружина,True,false_positive_single_adult_victim
+114928153,1,співмешканка,True,false_positive_single_adult_victim
+114946353,1,мати,True,false_positive_single_adult_victim
+114864100,1,мати,True,false_positive_single_adult_victim
+114754485,2,дружина; син,True,confirmed_child_relation
+114743345,1,інший_родич,True,confirmed_minor_in_text_multi_or_other
+114741008,1,мати,True,false_positive_single_adult_victim
+114705272,1,співмешканка,True,false_positive_single_adult_victim
+114604558,1,інший_родич,True,ambiguous_other_rel_or_multi
+114574571,1,колишня_дружина,True,false_positive_single_adult_victim
+114567903,1,колишня_дружина,True,false_positive_single_adult_victim
+114529358,1,співмешканка,True,false_positive_single_adult_victim
+114543251,1,співмешканка,True,false_positive_single_adult_victim
+114533037,1,сестра_брат,True,ambiguous_other_rel_or_multi
+114464832,2,дружина; син,True,confirmed_child_relation
+114407141,1,дружина,True,false_positive_single_adult_victim
+114338147,1,співмешканка,True,false_positive_single_adult_victim
+114287001,1,син,True,confirmed_child_relation
+114288694,2,співмешканка; син,True,confirmed_child_relation
+114246201,1,співмешканка,True,false_positive_single_adult_victim
+114385565,1,дружина,True,false_positive_single_adult_victim
+114030910,1,сестра_брат,True,ambiguous_other_rel_or_multi
+114003097,1,дружина,True,false_positive_single_adult_victim
+113959638,1,співмешканка,True,false_positive_single_adult_victim
+113997668,1,колишня_дружина,True,false_positive_single_adult_victim
+113645846,1,співмешканка,True,false_positive_single_adult_victim
+113646845,1,співмешканка,True,false_positive_single_adult_victim
+113581970,1,дружина,True,false_positive_single_adult_victim
+113464460,1,співмешканка,True,false_positive_single_adult_victim
+113457164,1,дружина,True,false_positive_single_adult_victim
+114494587,1,дружина,True,false_positive_single_adult_victim
+113410627,1,колишня_дружина,True,false_positive_single_adult_victim
+113293140,1,колишня_дружина,True,false_positive_single_adult_victim
+113223957,1,дружина,True,false_positive_single_adult_victim
+113346310,1,мати,True,false_positive_single_adult_victim
+113120587,1,мати,True,false_positive_single_adult_victim
+113114449,1,співмешканка,True,false_positive_single_adult_victim
+113027996,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+112954399,2,дружина; син,True,confirmed_child_relation
+113006791,1,сестра_брат,True,ambiguous_other_rel_or_multi
+112867463,1,колишня_дружина,True,false_positive_single_adult_victim
+112915640,1,дружина,True,false_positive_single_adult_victim
+112909965,1,дружина,True,false_positive_single_adult_victim
+112907720,1,співмешканка,True,false_positive_single_adult_victim
+112826395,1,син,True,confirmed_child_relation
+112813796,1,співмешканка,True,false_positive_single_adult_victim
+112603749,1,колишня_дружина,False,false_positive_single_adult_victim
+112503706,1,співмешканка,True,false_positive_single_adult_victim
+112480867,1,дружина,True,false_positive_single_adult_victim
+112479386,1,інший_родич,True,confirmed_minor_in_text_multi_or_other
+112492295,1,колишня_дружина,True,false_positive_single_adult_victim
+112366742,1,сестра_брат,True,ambiguous_other_rel_or_multi
+112365656,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+112326924,1,сестра_брат,True,ambiguous_other_rel_or_multi
+112191362,1,колишня_дружина,True,false_positive_single_adult_victim
+112140931,2,колишня_дружина; дочка,True,confirmed_child_relation
+112144957,1,співмешканка,True,false_positive_single_adult_victim
+111810310,1,інший_родич,True,ambiguous_other_rel_or_multi
+111806031,1,колишня_дружина,True,false_positive_single_adult_victim
+111770658,3,колишня_дружина; дочка; син,True,confirmed_child_relation
+111699423,1,співмешканка,True,false_positive_single_adult_victim
+112084879,1,колишня_дружина,True,false_positive_single_adult_victim
+111652401,1,дружина,True,false_positive_single_adult_victim
+111582425,1,дружина,True,false_positive_single_adult_victim
+111581923,3,дружина; інший_родич,True,ambiguous_other_rel_or_multi
+111575817,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+111570483,1,співмешканка; колишня_дружина,True,false_positive_single_adult_victim
+111857406,1,колишня_дружина,True,false_positive_single_adult_victim
+111555797,1,інший_родич,True,ambiguous_other_rel_or_multi
+111516248,1,дружина,True,false_positive_single_adult_victim
+111510782,1,дружина,True,false_positive_single_adult_victim
+111488254,1,дружина,True,false_positive_single_adult_victim
+111427053,1,співмешканка,True,false_positive_single_adult_victim
+111404387,1,дружина,True,false_positive_single_adult_victim
+111225666,1,дружина,True,false_positive_single_adult_victim
+111223227,1,співмешканка,True,false_positive_single_adult_victim
+111179540,1,співмешканка,True,false_positive_single_adult_victim
+111193859,1,колишня_дружина,True,false_positive_single_adult_victim
+111151290,1,співмешканка,True,false_positive_single_adult_victim
+111139297,1,співмешканка,True,false_positive_single_adult_victim
+111017272,1,співмешканка,True,false_positive_single_adult_victim
+110976272,1,співмешканка,True,false_positive_single_adult_victim
+110987514,1,співмешканка,True,false_positive_single_adult_victim
+111372796,1,мати,True,false_positive_single_adult_victim
+110868622,1,син,False,confirmed_child_relation
+110865591,1,співмешканка,True,false_positive_single_adult_victim
+110814236,1,дружина,True,false_positive_single_adult_victim
+110809735,1,співмешканка,True,false_positive_single_adult_victim
+110791143,1,співмешканка,True,false_positive_single_adult_victim
+110785221,1,дружина,True,false_positive_single_adult_victim
+110783473,1,колишня_дружина,True,false_positive_single_adult_victim
+110697205,1,дочка,True,confirmed_child_relation
+110682847,2,дочка; інший_родич,True,confirmed_child_relation
+110682452,1,колишня_дружина,True,false_positive_single_adult_victim
+110710834,1,дочка,False,confirmed_child_relation
+110652748,1,співмешканка,True,false_positive_single_adult_victim
+110657106,1,співмешканка,True,false_positive_single_adult_victim
+110826407,1,колишня_дружина,True,false_positive_single_adult_victim
+110487786,1,дружина,True,false_positive_single_adult_victim
+110933170,1,мати,True,false_positive_single_adult_victim
+110444022,1,сестра_брат,True,ambiguous_other_rel_or_multi
+110326814,1,дружина,True,false_positive_single_adult_victim
+110326569,1,колишня_дружина,True,false_positive_single_adult_victim
+110133289,1,дружина,True,false_positive_single_adult_victim
+110131937,1,співмешканка,True,false_positive_single_adult_victim
+110108233,1,співмешканка,True,false_positive_single_adult_victim
+109988440,1,сестра_брат,False,confirmed_minor_in_text_multi_or_other
+109950659,1,дружина,True,false_positive_single_adult_victim
+109804338,1,співмешканка,True,false_positive_single_adult_victim
+109979657,1,батько,True,false_positive_single_adult_victim
+109690048,1,співмешканка,True,false_positive_single_adult_victim
+109646890,1,дружина,True,false_positive_single_adult_victim
+109704913,1,дружина,True,false_positive_single_adult_victim
+109603599,1,співмешканка,True,false_positive_single_adult_victim
+109602379,1,співмешканка,True,false_positive_single_adult_victim
+109580489,1,дружина,True,false_positive_single_adult_victim
+109528309,1,дружина,True,false_positive_single_adult_victim
+109551165,1,дочка,True,confirmed_child_relation
+109510928,2,колишня_дружина; дочка,True,confirmed_child_relation
+109467253,1,сестра_брат,True,ambiguous_other_rel_or_multi
+109469375,1,співмешканка,True,false_positive_single_adult_victim
+109388180,1,співмешканка,True,false_positive_single_adult_victim
+109309613,1,мати,True,false_positive_single_adult_victim
+109289271,1,мати,True,false_positive_single_adult_victim
+109256145,1,колишня_дружина,True,false_positive_single_adult_victim
+109040591,2,співмешканка,True,ambiguous_other_rel_or_multi
+109095698,1,дружина,True,false_positive_single_adult_victim
+108970482,2,дружина; син,True,confirmed_child_relation
+108958609,1,батько,True,adult_rel_but_minor_text
+108949336,1,співмешканка,True,false_positive_single_adult_victim
+108867785,1,дочка,True,confirmed_child_relation
+108850665,1,співмешканка,True,false_positive_single_adult_victim
+108841492,1,мати,True,false_positive_single_adult_victim
+108770575,1,сестра_брат,True,ambiguous_other_rel_or_multi
+108701406,2,дружина; дочка,True,confirmed_child_relation
+108670663,1,співмешканка,True,false_positive_single_adult_victim
+108601208,1,співмешканка,True,false_positive_single_adult_victim
+108599180,1,співмешканка,True,false_positive_single_adult_victim
+108548120,2,колишня_дружина; син,True,confirmed_child_relation
+108527143,1,співмешканка,True,false_positive_single_adult_victim
+108451032,1,співмешканка,True,false_positive_single_adult_victim
+108351110,1,син,True,confirmed_child_relation
+108324351,1,дружина,True,false_positive_single_adult_victim
+108167935,1,колишня_дружина,True,false_positive_single_adult_victim
+108107321,1,дружина,True,false_positive_single_adult_victim
+108117432,1,дружина,True,false_positive_single_adult_victim
+108082719,1,співмешканка; колишня_дружина,True,false_positive_single_adult_victim
+107900426,1,дружина,True,false_positive_single_adult_victim
+107894796,1,колишня_дружина,True,false_positive_single_adult_victim
+108121488,1,колишня_дружина,True,false_positive_single_adult_victim
+107864250,1,дружина,True,false_positive_single_adult_victim
+107795169,4,дружина,True,ambiguous_other_rel_or_multi
+107773861,1,колишня_дружина,True,false_positive_single_adult_victim
+107693870,1,дружина,True,false_positive_single_adult_victim
+107614157,1,мати,True,false_positive_single_adult_victim
+107641651,1,дружина,True,false_positive_single_adult_victim
+107587857,1,дружина,True,false_positive_single_adult_victim
+107580252,1,дружина,True,false_positive_single_adult_victim
+107546757,1,дружина,True,false_positive_single_adult_victim
+107399412,1,колишня_дружина,True,false_positive_single_adult_victim
+107371107,1,співмешканка,True,false_positive_single_adult_victim
+107325398,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+107315878,1,колишня_дружина,True,false_positive_single_adult_victim
+107309336,1,колишня_дружина,True,false_positive_single_adult_victim
+107253061,1,інший_родич,True,ambiguous_other_rel_or_multi
+107341474,1,дружина,True,false_positive_single_adult_victim
+107054313,1,співмешканка,True,false_positive_single_adult_victim
+107042333,1,дружина,True,false_positive_single_adult_victim
+106958089,1,співмешканка,True,false_positive_single_adult_victim
+106947076,1,дружина,False,false_positive_single_adult_victim
+106767707,1,дружина,True,false_positive_single_adult_victim
+106627659,1,колишня_дружина,True,false_positive_single_adult_victim
+106605884,1,колишня_дружина,True,false_positive_single_adult_victim
+106423737,2,дружина; син,True,confirmed_child_relation
+106402823,1,дочка,True,confirmed_child_relation
+106376879,4,колишня_дружина; мати,True,confirmed_minor_in_text_multi_or_other
+106324611,1,колишня_дружина,True,false_positive_single_adult_victim
+106325239,1,колишня_дружина,True,false_positive_single_adult_victim
+106280692,1,співмешканка,True,false_positive_single_adult_victim
+106269780,1,дружина,True,false_positive_single_adult_victim
+106276074,1,співмешканка,True,false_positive_single_adult_victim
+106235967,1,дружина,True,false_positive_single_adult_victim
+106186602,1,мати,True,false_positive_single_adult_victim
+106084153,1,співмешканка,True,false_positive_single_adult_victim
+105999974,1,дружина,True,false_positive_single_adult_victim
+105959153,1,дружина,True,false_positive_single_adult_victim
+105891627,1,співмешканка,True,false_positive_single_adult_victim
+105874993,1,співмешканка,True,adult_rel_but_minor_text
+105816992,1,співмешканка,True,false_positive_single_adult_victim
+105765144,2,співмешканка; син,True,confirmed_child_relation
+105707494,1,колишня_дружина,True,false_positive_single_adult_victim
+105718361,2,колишня_дружина; син,True,confirmed_child_relation
+105580067,1,співмешканка,True,false_positive_single_adult_victim
+105475689,1,мати,True,adult_rel_but_minor_text
+105580115,1,колишня_дружина,True,false_positive_single_adult_victim
+105476530,1,інший_родич,False,confirmed_minor_in_text_multi_or_other
+105386629,1,співмешканка,True,false_positive_single_adult_victim
+105272562,1,дружина,True,false_positive_single_adult_victim
+105083348,1,співмешканка,True,false_positive_single_adult_victim
+104857599,1,колишня_дружина,True,false_positive_single_adult_victim
+104915803,1,співмешканка,True,false_positive_single_adult_victim
+104768916,1,колишня_дружина,True,false_positive_single_adult_victim
+104762496,2,дружина; син,True,confirmed_child_relation
+104689288,1,колишня_дружина,True,false_positive_single_adult_victim
+104697776,1,дружина,True,false_positive_single_adult_victim
+104645079,5,колишня_дружина; дочка; син,True,confirmed_child_relation
+104600656,1,дружина,True,false_positive_single_adult_victim
+104604857,1,дружина,True,false_positive_single_adult_victim
+104454469,1,колишня_дружина,True,false_positive_single_adult_victim
+104419737,1,співмешканка,True,false_positive_single_adult_victim
+104319096,1,колишня_дружина,True,false_positive_single_adult_victim
+104255067,1,співмешканка,True,false_positive_single_adult_victim
+104215799,1,співмешканка,True,false_positive_single_adult_victim
+104172364,1,дружина,True,false_positive_single_adult_victim
+104140830,1,співмешканка,True,false_positive_single_adult_victim
+104064188,1,колишня_дружина,True,false_positive_single_adult_victim
+104095143,1,колишня_дружина,True,false_positive_single_adult_victim
+103950921,1,співмешканка,True,false_positive_single_adult_victim
+103944464,1,сестра_брат,True,ambiguous_other_rel_or_multi
+103795263,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+103754019,1,колишня_дружина,True,false_positive_single_adult_victim
+103740908,1,колишня_дружина,True,false_positive_single_adult_victim
+103740659,1,дружина,True,false_positive_single_adult_victim
+103664470,1,колишня_дружина,True,false_positive_single_adult_victim
+103548110,3,дружина; син,True,confirmed_child_relation
+103544705,1,мати,True,false_positive_single_adult_victim
+103403982,1,співмешканка,True,false_positive_single_adult_victim
+103614318,1,дружина,True,false_positive_single_adult_victim
+103088070,1,дружина,True,false_positive_single_adult_victim
+103087697,1,мати,True,false_positive_single_adult_victim
+103066307,1,інший_родич,True,ambiguous_other_rel_or_multi
+103106601,2,дружина; дочка,True,confirmed_child_relation
+103001349,1,дружина,True,false_positive_single_adult_victim
+102884782,1,колишня_дружина; дружина,True,false_positive_single_adult_victim
+102868527,1,дружина,True,false_positive_single_adult_victim
+102777786,1,дружина,True,false_positive_single_adult_victim
+102749799,1,дружина,True,false_positive_single_adult_victim
+102668479,1,інший_родич,True,ambiguous_other_rel_or_multi
+102668367,4,колишня_дружина; син,True,confirmed_child_relation
+102586781,1,дружина,True,false_positive_single_adult_victim
+103071656,1,сестра_брат,True,ambiguous_other_rel_or_multi
+102551969,1,мати,True,false_positive_single_adult_victim
+102546537,1,колишня_дружина,True,false_positive_single_adult_victim
+102707038,1,дружина,True,false_positive_single_adult_victim
+102501043,1,дружина,True,false_positive_single_adult_victim
+102486646,1,співмешканка,True,false_positive_single_adult_victim
+102481696,1,колишня_дружина,True,false_positive_single_adult_victim
+102373954,1,колишня_дружина,True,false_positive_single_adult_victim
+102248124,1,колишня_дружина,True,false_positive_single_adult_victim
+102245521,1,колишня_дружина,True,false_positive_single_adult_victim
+102150612,1,колишня_дружина,True,false_positive_single_adult_victim
+102054401,1,колишня_дружина,True,false_positive_single_adult_victim
+101996807,1,колишня_дружина,True,false_positive_single_adult_victim
+101997157,1,співмешканка,True,false_positive_single_adult_victim
+101957296,1,колишня_дружина,True,false_positive_single_adult_victim
+101865573,1,співмешканка,True,false_positive_single_adult_victim
+101830330,4,дружина; дочка; син,True,confirmed_child_relation
+101780349,1,інший_родич,True,confirmed_minor_in_text_multi_or_other
+101839153,1,дружина,True,false_positive_single_adult_victim
+101731361,1,співмешканка,True,false_positive_single_adult_victim
+101712961,1,співмешканка,True,false_positive_single_adult_victim
+101718772,2,колишня_дружина,True,ambiguous_other_rel_or_multi
+101715746,1,мати,True,false_positive_single_adult_victim
+101579575,1,колишня_дружина,True,false_positive_single_adult_victim
+102391728,1,дружина,True,false_positive_single_adult_victim
+101480144,1,дружина,True,false_positive_single_adult_victim
+101449242,2,співмешканка; дочка,True,confirmed_child_relation
+101322908,1,співмешканка,True,false_positive_single_adult_victim
+101244103,1,співмешканка,True,false_positive_single_adult_victim
+101198441,1,дружина,True,false_positive_single_adult_victim
+101193413,1,співмешканка,True,false_positive_single_adult_victim
+101087542,2,дружина; син,False,confirmed_child_relation
+101024170,1,співмешканка,True,false_positive_single_adult_victim
+100969754,1,дружина,True,false_positive_single_adult_victim
+100970458,1,співмешканка,True,false_positive_single_adult_victim
+100706371,1,співмешканка,True,false_positive_single_adult_victim
+100698349,1,колишня_дружина,True,false_positive_single_adult_victim
+100634960,1,дружина; колишня_дружина,True,false_positive_single_adult_victim
+100575072,1,дочка,True,confirmed_child_relation
+100524477,1,колишня_дружина,True,false_positive_single_adult_victim
+100451993,1,сестра_брат,True,ambiguous_other_rel_or_multi
+100436661,1,співмешканка,True,false_positive_single_adult_victim
+100565724,1,дружина,True,false_positive_single_adult_victim
+100391411,1,дружина,True,false_positive_single_adult_victim
+100341183,2,колишня_дружина; інший_родич,True,ambiguous_other_rel_or_multi
+100557416,1,співмешканка,True,false_positive_single_adult_victim
+100152718,1,дружина,True,false_positive_single_adult_victim
+100166478,1,дружина,True,false_positive_single_adult_victim
+100053739,1,співмешканка,True,false_positive_single_adult_victim
+99881792,1,колишня_дружина,True,false_positive_single_adult_victim
+99873613,1,колишня_дружина,True,false_positive_single_adult_victim
+99788557,1,співмешканка,True,false_positive_single_adult_victim
+99662016,2,колишня_дружина; син,True,confirmed_child_relation
+99619886,1,колишня_дружина,False,false_positive_single_adult_victim
+99532675,1,дочка,True,confirmed_child_relation
+99364201,1,співмешканка,True,false_positive_single_adult_victim
+99319055,1,колишня_дружина,True,false_positive_single_adult_victim
+99262116,1,дружина,False,false_positive_single_adult_victim
+99261945,2,мати; сестра_брат,True,ambiguous_other_rel_or_multi
+99206446,1,колишня_дружина,True,false_positive_single_adult_victim
+99051439,1,співмешканка,True,false_positive_single_adult_victim
+99038383,1,колишня_дружина,True,false_positive_single_adult_victim
+98972650,2,колишня_дружина,True,ambiguous_other_rel_or_multi
+99023631,1,колишня_дружина,True,false_positive_single_adult_victim
+98781181,1,дружина,True,false_positive_single_adult_victim
+98720055,1,дружина,True,false_positive_single_adult_victim
+98623692,1,співмешканка,True,false_positive_single_adult_victim
+98623228,1,колишня_дружина,True,false_positive_single_adult_victim
+98403685,1,співмешканка,True,false_positive_single_adult_victim
+98383932,1,дружина,True,false_positive_single_adult_victim
+98329992,1,дружина,True,false_positive_single_adult_victim
+98198775,1,співмешканка,True,false_positive_single_adult_victim
+98167072,1,дружина,True,false_positive_single_adult_victim
+98155627,1,співмешканка,True,false_positive_single_adult_victim
+97995811,1,син,False,confirmed_child_relation
+97895991,1,співмешканка,True,false_positive_single_adult_victim
+97847949,1,дружина,True,false_positive_single_adult_victim
+97767812,1,співмешканка,True,false_positive_single_adult_victim
+97763740,1,співмешканка,True,false_positive_single_adult_victim
+97844231,1,сестра_брат,True,ambiguous_other_rel_or_multi
+97787339,1,співмешканка,True,false_positive_single_adult_victim
+97547798,2,мати; сестра_брат,True,confirmed_minor_in_text_multi_or_other
+97452139,1,дружина,True,false_positive_single_adult_victim
+97948963,2,мати; дочка,True,confirmed_child_relation
+97415546,1,дружина,True,false_positive_single_adult_victim
+97286172,1,колишня_дружина,True,false_positive_single_adult_victim
+97171999,1,співмешканка,True,false_positive_single_adult_victim
+97192424,1,співмешканка,True,false_positive_single_adult_victim
+97044221,1,дочка,True,confirmed_child_relation
+96974105,1,співмешканка,True,false_positive_single_adult_victim
+96903330,1,співмешканка,True,false_positive_single_adult_victim
+96841317,1,дружина,True,false_positive_single_adult_victim
+96819062,2,співмешканка,True,ambiguous_other_rel_or_multi
+96723791,1,співмешканка,True,false_positive_single_adult_victim
+96721508,1,співмешканка,True,false_positive_single_adult_victim
+96741348,1,співмешканка,True,false_positive_single_adult_victim
+96678711,1,дочка,True,confirmed_child_relation
+96555050,1,сестра_брат,True,ambiguous_other_rel_or_multi
+96565566,1,дружина,True,false_positive_single_adult_victim
+96768207,1,дружина,True,false_positive_single_adult_victim
+96450322,1,колишня_дружина,True,false_positive_single_adult_victim
+96445000,1,колишня_дружина,True,false_positive_single_adult_victim
+96415274,1,дочка,True,confirmed_child_relation
+96345760,1,співмешканка,True,false_positive_single_adult_victim
+96298103,1,співмешканка,True,false_positive_single_adult_victim
+96195335,2,колишня_дружина; дочка,True,confirmed_child_relation
+96157410,1,співмешканка,True,false_positive_single_adult_victim
+96086863,1,дружина,False,false_positive_single_adult_victim
+96084864,1,дружина,True,false_positive_single_adult_victim
+95959285,1,син,True,confirmed_child_relation
+95949818,1,дружина,True,false_positive_single_adult_victim
+95921050,1,дружина,True,false_positive_single_adult_victim
+95907684,4,колишня_дружина; дочка; син,True,confirmed_child_relation
+95878946,1,співмешканка,True,false_positive_single_adult_victim
+95851707,1,співмешканка,True,false_positive_single_adult_victim
+95793984,1,дочка,False,confirmed_child_relation
+95755013,1,дружина,True,false_positive_single_adult_victim
+95860026,1,колишня_дружина,True,false_positive_single_adult_victim
+95458583,1,мати,True,false_positive_single_adult_victim
+95414971,1,дружина,True,false_positive_single_adult_victim
+95422764,1,колишня_дружина,True,false_positive_single_adult_victim
+95293758,1,дружина,True,false_positive_single_adult_victim
+95247662,1,співмешканка,True,false_positive_single_adult_victim
+95164496,2,дружина; син,True,confirmed_child_relation
+95090797,1,співмешканка,True,false_positive_single_adult_victim
+94991390,1,дружина,True,false_positive_single_adult_victim
+95055161,1,дружина,True,false_positive_single_adult_victim
+94955102,1,інший_родич,False,confirmed_minor_in_text_multi_or_other
+94952230,1,колишня_дружина,True,false_positive_single_adult_victim
+94792069,1,дружина,True,false_positive_single_adult_victim
+95699192,2,колишня_дружина; дочка,True,confirmed_child_relation
+94791460,1,син,True,confirmed_child_relation
+94743171,1,дружина,True,false_positive_single_adult_victim
+94689177,1,мати,True,false_positive_single_adult_victim
+94686453,1,дружина,True,false_positive_single_adult_victim
+94652962,2,дружина; інший_родич,False,confirmed_minor_in_text_multi_or_other
+95177934,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+94674670,2,колишня_дружина; інший_родич,True,ambiguous_other_rel_or_multi
+94406736,1,співмешканка,True,false_positive_single_adult_victim
+94390125,1,колишня_дружина,True,false_positive_single_adult_victim
+94377406,1,сестра_брат,True,ambiguous_other_rel_or_multi
+94265666,2,дружина; дочка,True,confirmed_child_relation
+94254977,1,колишня_дружина; співмешканка,True,false_positive_single_adult_victim
+94045298,1,колишня_дружина,True,false_positive_single_adult_victim
+93796363,2,колишня_дружина; дочка,True,confirmed_child_relation
+93751369,1,співмешканка,True,false_positive_single_adult_victim
+93731692,1,співмешканка,True,false_positive_single_adult_victim
+93682191,2,співмешканка,True,ambiguous_other_rel_or_multi
+93350132,1,співмешканка,False,false_positive_single_adult_victim
+93289784,1,дружина,True,false_positive_single_adult_victim
+93132491,1,співмешканка,True,false_positive_single_adult_victim
+93059448,1,сестра_брат,True,ambiguous_other_rel_or_multi
+92957040,1,дружина,True,false_positive_single_adult_victim
+92950439,1,співмешканка,True,false_positive_single_adult_victim
+93182602,2,колишня_дружина; син,True,confirmed_child_relation
+92900374,1,колишня_дружина,True,false_positive_single_adult_victim
+92831381,1,колишня_дружина,True,false_positive_single_adult_victim
+92802775,1,співмешканка,True,false_positive_single_adult_victim
+92792719,1,колишня_дружина,True,false_positive_single_adult_victim
+92861819,1,колишня_дружина,True,false_positive_single_adult_victim
+92813033,1,співмешканка,True,false_positive_single_adult_victim
+92715279,1,співмешканка,True,false_positive_single_adult_victim
+92348675,1,колишня_дружина,True,false_positive_single_adult_victim
+92130642,1,співмешканка,True,false_positive_single_adult_victim
+92078515,1,колишня_дружина,True,false_positive_single_adult_victim
+92076420,1,дружина,True,false_positive_single_adult_victim
+92040860,1,колишня_дружина,True,false_positive_single_adult_victim
+92030177,1,співмешканка,True,false_positive_single_adult_victim
+91943292,1,дружина,True,false_positive_single_adult_victim
+91798036,1,дружина,True,false_positive_single_adult_victim
+91753528,2,дочка; колишня_дружина,True,confirmed_child_relation
+91615233,1,сестра_брат,True,ambiguous_other_rel_or_multi
+91440950,1,колишня_дружина,True,false_positive_single_adult_victim
+91409094,1,колишня_дружина,True,false_positive_single_adult_victim
+90946289,1,дружина,True,false_positive_single_adult_victim
+90786435,1,співмешканка,False,false_positive_single_adult_victim
+90608335,1,співмешканка,True,false_positive_single_adult_victim
+90601723,1,дружина,True,false_positive_single_adult_victim
+90531345,2,дружина; син,True,confirmed_child_relation
+90480389,1,співмешканка,True,false_positive_single_adult_victim
+90055787,1,співмешканка,True,false_positive_single_adult_victim
+90053883,1,співмешканка,True,false_positive_single_adult_victim
+90033703,1,мати,True,false_positive_single_adult_victim
+89913087,1,колишня_дружина,True,false_positive_single_adult_victim
+89891239,1,співмешканка,True,false_positive_single_adult_victim
+89787706,2,співмешканка; дочка,True,confirmed_child_relation
+89784969,1,співмешканка,True,false_positive_single_adult_victim
+89654254,1,сестра_брат,True,ambiguous_other_rel_or_multi
+89632817,1,дружина,True,false_positive_single_adult_victim
+89601623,1,дружина,True,false_positive_single_adult_victim
+89559105,1,колишня_дружина,True,false_positive_single_adult_victim
+89499508,2,колишня_дружина; інший_родич,False,ambiguous_other_rel_or_multi
+90859586,1,син,False,confirmed_child_relation
+89339382,1,дружина,True,false_positive_single_adult_victim
+89339196,1,співмешканка,True,false_positive_single_adult_victim
+89221881,1,дружина,True,false_positive_single_adult_victim
+89206234,1,дружина,True,false_positive_single_adult_victim
+89193900,1,співмешканка; колишня_дружина,True,false_positive_single_adult_victim
+89164147,1,дружина,True,false_positive_single_adult_victim
+89173679,1,співмешканка,True,false_positive_single_adult_victim
+89141753,1,співмешканка,True,false_positive_single_adult_victim
+88991810,1,дружина,True,false_positive_single_adult_victim
+88896419,1,співмешканка,True,false_positive_single_adult_victim
+88785975,2,співмешканка,True,ambiguous_other_rel_or_multi
+88753523,1,співмешканка,True,false_positive_single_adult_victim
+88505242,1,колишня_дружина,True,false_positive_single_adult_victim
+88388469,2,мати; сестра_брат,True,ambiguous_other_rel_or_multi
+88177610,1,співмешканка,True,false_positive_single_adult_victim
+88188817,1,співмешканка,True,false_positive_single_adult_victim
+87907448,1,дружина,True,false_positive_single_adult_victim
+87872710,1,мати,True,false_positive_single_adult_victim
+87770153,1,співмешканка,True,false_positive_single_adult_victim
+87697092,1,співмешканка,True,false_positive_single_adult_victim
+87475706,1,син,True,confirmed_child_relation
+87348473,2,дружина,True,ambiguous_other_rel_or_multi
+87340108,1,колишня_дружина,True,false_positive_single_adult_victim
+87281695,1,колишня_дружина,True,false_positive_single_adult_victim
+87157655,1,дочка,True,confirmed_child_relation
+86972140,1,мати,True,false_positive_single_adult_victim
+86912319,1,дружина,True,false_positive_single_adult_victim
+86646272,1,дружина,True,false_positive_single_adult_victim
+86574027,1,дружина,True,false_positive_single_adult_victim
+86512788,1,колишня_дружина,True,false_positive_single_adult_victim
+86512637,2,дружина; інший_родич,True,ambiguous_other_rel_or_multi
+86448407,1,дружина,True,false_positive_single_adult_victim
+86381058,3,син; дочка,True,confirmed_child_relation
+86216696,1,колишня_дружина,True,false_positive_single_adult_victim
+86197418,1,колишня_дружина,True,false_positive_single_adult_victim
+85755467,1,дружина,True,false_positive_single_adult_victim
+85752894,1,дружина; колишня_дружина,True,false_positive_single_adult_victim
+85688756,1,співмешканка,True,false_positive_single_adult_victim
+85474924,1,колишня_дружина,True,false_positive_single_adult_victim
+85407744,1,співмешканка,True,false_positive_single_adult_victim
+85276452,1,колишня_дружина,True,false_positive_single_adult_victim
+86489649,1,мати,True,false_positive_single_adult_victim
+85188416,1,колишня_дружина,True,false_positive_single_adult_victim
+85073302,1,колишня_дружина,False,false_positive_single_adult_victim
+84798438,1,колишня_дружина,True,false_positive_single_adult_victim
+84531855,1,колишня_дружина,True,false_positive_single_adult_victim
+84511663,1,співмешканка,True,false_positive_single_adult_victim
+84465603,1,співмешканка; колишня_дружина,True,false_positive_single_adult_victim
+83635793,1,інший_родич,True,ambiguous_other_rel_or_multi
+83188266,2,мати; сестра_брат,True,ambiguous_other_rel_or_multi
+82692602,2,співмешканка; дочка,True,confirmed_child_relation

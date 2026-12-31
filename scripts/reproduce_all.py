@@ -239,13 +239,68 @@ def reproduce() -> None:
         })
     write_csv(TABLES_DIR / "table4_military_ubd_comparison.csv", list(mil_rows[0].keys()), mil_rows)
 
-    # Core summary metrics & assertions
+    # Core summary metrics & programmatic audits
     st91_total = sum(1 for r in guilty if r["restrictive_measures_91_1"].strip())
     mil_total = sum(1 for r in guilty if r["offender_military_or_ubd"] in {"діючий_військовослужбовець", "ветеран_УБД_мобілізований_раніше"})
     acq_total = sum(1 for r in clean if r["verdict_outcome"] == "виправдувальний")
-    phys_fact_total = sum(1 for r in guilty_full if r["physical_violence_in_facts"] == "True")
-    phys_qual_total = sum(1 for r in guilty_full if "фізичне" in split_semi(r["violence_types_qualified"]))
-    phys_gap = sum(1 for r in guilty_full if r["physical_violence_in_facts"] == "True" and "фізичне" not in split_semi(r["violence_types_qualified"]))
+    phys_fact_raw = sum(1 for r in guilty_full if r["physical_violence_in_facts"] == "True")
+    phys_qual_raw = sum(1 for r in guilty_full if "фізичне" in split_semi(r["violence_types_qualified"]))
+    phys_gap_raw = sum(1 for r in guilty_full if r["physical_violence_in_facts"] == "True" and "фізичне" not in split_semi(r["violence_types_qualified"]))
+
+    # Load deterministic full-text programmatic audits
+    phys_audit_path = DATA_DIR / "programmatic_audit_1721.csv"
+    fp_phys_ids, missed_phys_ids, confirmed_gap_ids = set(), set(), set()
+    with phys_audit_path.open("r", encoding="utf-8-sig") as f:
+        for ar in csv.DictReader(f):
+            did = str(ar["doc_id"]).strip()
+            cat = ar["verified_category"]
+            if cat == "5_Помилка_LLM_лише_погроза_або_шаблон_фізичний_дискомфорт":
+                fp_phys_ids.add(did)
+            elif cat == "1_LLM_пропустила_фізичне_у_кваліфікації":
+                missed_phys_ids.add(did)
+            elif cat == "3_Підтверджене_приховане_фізичне_насильство":
+                confirmed_gap_ids.add(did)
+
+    phys_fact_post = phys_fact_raw - len(fp_phys_ids)
+    phys_qual_post = phys_qual_raw + len(missed_phys_ids)
+    phys_gap_post = len(confirmed_gap_ids)
+
+    minor_audit_path = DATA_DIR / "programmatic_audit_minor_victims.csv"
+    confirmed_minor_n = 0
+    fp_minor_n = 0
+    with minor_audit_path.open("r", encoding="utf-8-sig") as f:
+        for mr in csv.DictReader(f):
+            c = mr["audit_category"]
+            if c in {"confirmed_child_relation", "confirmed_minor_in_text_multi_or_other", "adult_rel_but_minor_text"}:
+                confirmed_minor_n += 1
+            elif c.startswith("false_positive"):
+                fp_minor_n += 1
+
+    # Same-period 2024-2026 Military / Veterans / Civilians comparison (Table 2 in article)
+    mil_2426_rows = []
+    for grp_lbl, grp_val in [
+        ("Діючі військові (2024-2026)", "діючий_військовослужбовець"),
+        ("Ветерани / УБД (2024-2026)", "ветеран_УБД_мобілізований_раніше"),
+        ("Цивільні (2024-2026)", "ні"),
+    ]:
+        sub = [r for r in guilty_full if r["offender_military_or_ubd"] == grp_val and r["adj_year"] in {"2024", "2025", "2026"}]
+        nc = [r for r in sub if r["cumulation_70_71_applied"] == "ні"]
+        n_s = len(sub)
+        n_nc = len(nc)
+        mil_2426_rows.append({
+            "group": grp_lbl,
+            "n": n_s,
+            "community_service_pct": round(sum(1 for r in sub if r["punishment_126_1_type"] == "громадські_роботи") / n_s * 100, 2),
+            "probation_supervision_pct": round(sum(1 for r in sub if r["punishment_126_1_type"] == "пробаційний_нагляд") / n_s * 100, 2),
+            "imprisonment_126_1_pct": round(sum(1 for r in sub if r["punishment_126_1_type"] == "позбавлення_волі") / n_s * 100, 2),
+            "probation_75_total_pct": round(sum(1 for r in sub if r["probation_release_75"] == "True") / n_s * 100, 2),
+            "real_prison_final_pct": round(sum(1 for r in sub if r["final_punishment_type"] == "позбавлення_волі" and r["probation_release_75"] != "True") / n_s * 100, 2),
+            "real_prison_no_cumul_pct": round(sum(1 for r in nc if r["final_punishment_type"] == "позбавлення_волі" and r["probation_release_75"] != "True") / n_nc * 100, 2),
+            "st_91_1_pct": round(sum(1 for r in sub if r["restrictive_measures_91_1"].strip()) / n_s * 100, 2),
+            "reconciliation_pct": round(sum(1 for r in sub if r["procedure_type"] == "угода_про_примирення") / n_s * 100, 2),
+            "phys_in_facts_post_pct": round(sum(1 for r in sub if r["physical_violence_in_facts"] == "True" and str(r["doc_id"]).strip() not in fp_phys_ids) / n_s * 100, 2),
+        })
+    write_csv(TABLES_DIR / "table4_military_ubd_2024_2026.csv", list(mil_2426_rows[0].keys()), mil_2426_rows)
 
     v_rel = Counter()
     v_vuln = Counter()
@@ -269,9 +324,14 @@ def reproduce() -> None:
         "acquittals": acq_total,
         "military_ubd_total": mil_total,
         "st_91_1_total": st91_total,
-        "physical_in_facts": phys_fact_total,
-        "physical_qualified": phys_qual_total,
-        "physical_gap_not_qualified": phys_gap,
+        "physical_in_facts_raw": phys_fact_raw,
+        "physical_in_facts_post_audit": phys_fact_post,
+        "physical_qualified_raw": phys_qual_raw,
+        "physical_qualified_post_audit": phys_qual_post,
+        "physical_gap_raw": phys_gap_raw,
+        "physical_gap_confirmed_post_audit": phys_gap_post,
+        "minor_victims_confirmed_post_audit": confirmed_minor_n,
+        "minor_victims_fp_witness_confusion": fp_minor_n,
     }
     (TABLES_DIR / "analytics_summary_126_1.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8"
@@ -329,42 +389,48 @@ def reproduce() -> None:
     fig.savefig(CHARTS_DIR / "fig2_regions_top15.png", dpi=300)
     plt.close(fig)
 
-    # Fig 3
+    # Fig 3 (with audited minor victims = 203)
     rel_map = {"мати": "Мати", "співмешканка": "Співмешканка", "дружина": "Дружина", "колишня_дружина": "Колишня дружина", "інший_родич": "Інший родич", "батько": "Батько", "сестра_брат": "Сестра / брат", "дочка": "Дочка", "син": "Син", "чоловік_або_колишній": "Чоловік / колишній"}
     rel_items = sorted([(rel_map[k], v_rel[k]) for k in rel_map if k in v_rel], key=lambda item: item[1])
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.5, 5.0), dpi=300, gridspec_kw={"width_ratios": [1.35, 1.0]})
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.8, 5.4), dpi=300, gridspec_kw={"width_ratios": [1.15, 1.15], "wspace": 0.24})
     bars1 = ax1.barh([i[0] for i in rel_items], [i[1] for i in rel_items], color="#0284C7", alpha=0.88, height=0.68)
     for b, val in zip(bars1, [i[1] for i in rel_items]):
         ax1.text(val + 30, b.get_y() + b.get_height() / 2, f"{val:,} ({val/N_gf*100:.1f}%)".replace(",", " "), va="center", fontsize=8.5)
-    ax1.set_xlim(0, 2850)
+    ax1.set_xlim(0, 2900)
     ax1.grid(axis="x", linestyle="--", alpha=0.45)
     ax1.set_title("А. Родинний зв'язок потерпілого щодо кривдника", fontsize=10.5, fontweight="bold")
     ch_pres = sum(1 for r in guilty_full if r["children_present_or_witnessed"] == "True")
-    v_labels = ["Особи похилого\nвіку", "Діти як\nочевидці*", "Малолітні /\nнеповнолітні", "Особи з\nінвалідністю", "Вагітні /\nбезпорадний"]
-    v_vals = [v_vuln["похилий_вік"], ch_pres, v_vuln["малолітня_неповнолітня_дитина"], v_vuln["інвалідність"], v_vuln["вагітність"] + v_vuln["безпорадний_стан"]]
-    bars2 = ax2.bar(v_labels, v_vals, color=["#DC2626", "#F59E0B", "#EA580C", "#7C3AED", "#64748B"], alpha=0.88, width=0.58)
+    v_labels = ["Особи\nпохилого\nвіку", "Діти як\nочевидці*", "Малолітні /\nнеповнолітні\nпотерпілі**", "Особи з\nінвалідністю", "Вагітні /\nбезпорадний\nстан"]
+    v_vals = [v_vuln["похилий_вік"], ch_pres, confirmed_minor_n, v_vuln["інвалідність"], v_vuln["вагітність"] + v_vuln["безпорадний_стан"]]
+    bars2 = ax2.bar(v_labels, v_vals, color=["#DC2626", "#F59E0B", "#EA580C", "#7C3AED", "#64748B"], alpha=0.88, width=0.52)
     for b, val in zip(bars2, v_vals):
-        ax2.text(b.get_x() + b.get_width() / 2, val + 28, f"{val:,}\n({val/N_gf*100:.1f}%)".replace(",", " "), ha="center", va="bottom", fontsize=8.3, fontweight="bold")
+        ax2.text(b.get_x() + b.get_width() / 2, val + 28, f"{val:,}\n({val/N_gf*100:.1f}%)".replace(",", " "), ha="center", va="bottom", fontsize=8.4, fontweight="bold")
     ax2.set_ylim(0, 1850)
     ax2.grid(axis="y", linestyle="--", alpha=0.45)
-    ax2.set_title("Б. Вразливі групи та присутність дітей", fontsize=10.5, fontweight="bold")
-    fig.suptitle("Рис. 3. Профіль потерпілих у вироках за ст. 126-1 КК України (2019–2026 рр.)", fontsize=11.8, fontweight="bold", y=0.98)
-    fig.tight_layout(rect=[0, 0.02, 1, 0.94])
+    ax2.tick_params(axis="x", labelsize=8.4)
+    ax2.set_title("Б. Вразливі групи та присутність дітей (після аудиту)", fontsize=10.3, fontweight="bold")
+    fig.suptitle("Рис. 3. Профіль потерпілих у вироках за ст. 126-1 КК України (2019-2026 рр.)", fontsize=11.8, fontweight="bold", y=0.97)
+    fig.text(0.5, 0.015, "*«Діти як очевидці» - вчинення насильства в присутності дітей. **«Малолітні/неповнолітні потерпілі» - підтверджені після аудиту (вилучено 700 випадків із дорослим потерпілим).", ha="center", fontsize=8.1, color="#64748B", style="italic")
+    fig.subplots_adjust(left=0.14, right=0.98, top=0.87, bottom=0.19, wspace=0.25)
     fig.savefig(CHARTS_DIR / "fig3_victims_and_relations.png", dpi=300)
     plt.close(fig)
 
-    # Fig 4
+    # Fig 4 (post-audit physical violence: 3 581 / 2 339 / 1 132)
     psych_q = sum(1 for r in guilty_full if "психологічне" in split_semi(r["violence_types_qualified"]))
     econ_q = sum(1 for r in guilty_full if "економічне" in split_semi(r["violence_types_qualified"]))
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.2, 4.8), dpi=300)
-    cats = ["Психологічне\n(кваліфікація)", "Фізичне\n(у фабулі)", "Фізичне\n(кваліфікація)", "Економічне\n(кваліфікація)", "Сексуальне\n(кваліфікація)"]
-    vals = [psych_q, phys_fact_total, phys_qual_total, econ_q, 0]
+    cats = ["Психологічне\n(кваліфікація)", "Фізичне\n(у фабулі\nфактично)", "Фізичне\n(у кваліфікації\nсуду)", "Економічне\n(кваліфікація)", "Сексуальне\n(кваліфікація)"]
+    vals = [psych_q, phys_fact_post, phys_qual_post, econ_q, 0]
     bars = ax1.bar(cats, vals, color=["#2563EB", "#DC2626", "#F97316", "#8B5CF6", "#94A3B8"], alpha=0.88, width=0.58)
     for b, val in zip(bars, vals):
         ax1.text(b.get_x() + b.get_width() / 2, val + 130, f"{val:,}\n({val/N_gf*100:.1f}%)".replace(",", " "), ha="center", va="bottom", fontsize=8.4, fontweight="bold")
     ax1.set_ylim(0, 9600)
     ax1.grid(axis="y", linestyle="--", alpha=0.45)
-    ax1.set_title("А. Види насильства: кваліфікація vs фабула", fontsize=10.5, fontweight="bold")
+    ax1.set_title("А. Види насильства: кваліфікація vs фабула (після аудиту)", fontsize=10.3, fontweight="bold")
+    ax1.annotate(f"Підтверджений розрив:\n{phys_gap_post:,} вироки ({phys_gap_post/N_gf*100:.1f}%)\nбез кваліф. «фізичне»".replace(",", " ").replace(".", ","),
+                 xy=(2.24, phys_qual_post), xytext=(2.15, 5600),
+                 arrowprops=dict(arrowstyle="->", color="#B91C1C", lw=1.3), fontsize=8.4, color="#B91C1C", fontweight="bold",
+                 bbox=dict(boxstyle="round,pad=0.35", fc="#FEF2F2", ec="#FCA5A5"))
     b_keys = ["1", "2", "3", "4", "5+"]
     b_vals = [p173_buckets[k] for k in b_keys]
     tot_b = sum(b_vals)
@@ -379,8 +445,8 @@ def reproduce() -> None:
     fig.savefig(CHARTS_DIR / "fig4_violence_types_and_gap.png", dpi=300)
     plt.close(fig)
 
-    # Fig 5
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.2, 5.2), dpi=300, gridspec_kw={"width_ratios": [1.25, 1.0]})
+    # Fig 5 (Panel B: same-period 2024-2026 comparison)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.2, 5.7), dpi=300, gridspec_kw={"width_ratios": [1.05, 1.25]})
     p_types = [("громадські_роботи", "Громадські роботи", "#3B82F6"), ("пробаційний_нагляд", "Пробаційний нагляд", "#10B981"), ("обмеження_волі", "Обмеження волі", "#F59E0B"), ("позбавлення_волі", "Позбавлення волі", "#EF4444"), ("арешт", "Арешт (до 2024)", "#6366F1"), ("штраф_ст_69", "Штраф (ст. 69)", "#94A3B8")]
     bottom = np.zeros(len(years))
     for key, label, col in p_types:
@@ -390,22 +456,23 @@ def reproduce() -> None:
     ax1.set_xticks(x)
     ax1.set_xticklabels(years, fontsize=9.5)
     ax1.set_ylim(0, 105)
-    ax1.legend(loc="upper center", bbox_to_anchor=(0.5, -0.11), ncol=3, fontsize=8.3)
-    ax1.set_title("А. Трансформація покарань за ст. 126-1 КК (2019–2026)", fontsize=10.3, fontweight="bold")
-    metrics_lbl = ["Громадські\nроботи", "Пробаційний\nнагляд", "Позбавлення\nволі (126-1)", "Реальна\nтюрма (фінал)", "Звільнення\nст. 75 КК", "Заходи\nст. 91-1 КК"]
+    ax1.legend(loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=3, fontsize=8.3)
+    ax1.set_title("А. Трансформація покарань за ст. 126-1 КК (2019-2026)", fontsize=10.3, fontweight="bold")
+    metrics_lbl = ["Громадські\nроботи", "Пробаційний\nнагляд", "Позбавлення\nволі\n(ст. 126-1)", "Позбавлення\nволі\n(реальне)", "Звільнення\nза ст. 75 КК", "Заходи\nза ст. 91-1 КК"]
     keys_m = ["community_service_pct", "probation_supervision_pct", "imprisonment_126_1_pct", "real_prison_final_pct", "probation_75_total_pct", "st_91_1_pct"]
     xm = np.arange(len(metrics_lbl))
-    w = 0.26
-    ax2.bar(xm - w, [mil_rows[0][k] for k in keys_m], width=w, color="#047857", label=f"Діючі військові (n={mil_rows[0]['n']})")
-    ax2.bar(xm, [mil_rows[1][k] for k in keys_m], width=w, color="#0EA5E9", label=f"Ветерани / УБД (n={mil_rows[1]['n']})")
-    ax2.bar(xm + w, [mil_rows[2][k] for k in keys_m], width=w, color="#64748B", label=f"Цивільні (n={mil_rows[2]['n']:,})".replace(",", " "))
+    w = 0.25
+    ax2.bar(xm - w, [mil_2426_rows[0][k] for k in keys_m], width=w, color="#047857", label=f"Діючі військові (n={mil_2426_rows[0]['n']})")
+    ax2.bar(xm, [mil_2426_rows[1][k] for k in keys_m], width=w, color="#0EA5E9", label=f"Ветерани / УБД (n={mil_2426_rows[1]['n']})")
+    ax2.bar(xm + w, [mil_2426_rows[2][k] for k in keys_m], width=w, color="#64748B", label=f"Цивільні (n={mil_2426_rows[2]['n']:,})".replace(",", " "))
     ax2.set_xticks(xm)
-    ax2.set_xticklabels(metrics_lbl, fontsize=8.0)
-    ax2.set_ylim(0, 52)
-    ax2.legend(loc="upper center", bbox_to_anchor=(0.5, -0.11), ncol=2, fontsize=8.2)
-    ax2.set_title("Б. Покарання: військові / УБД vs цивільні", fontsize=10.3, fontweight="bold")
-    fig.suptitle("Рис. 5. Еволюція системи покарань за ст. 126-1 КК України та специфіка військових/УБД", fontsize=11.5, fontweight="bold", y=0.98)
-    fig.tight_layout(rect=[0, 0.07, 1, 0.94])
+    ax2.set_xticklabels(metrics_lbl, fontsize=8.2)
+    ax2.set_ylabel("Частка у групі, 2024-2026 рр. (%)", fontsize=9.5, fontweight="bold")
+    ax2.set_ylim(0, 68)
+    ax2.legend(loc="upper center", bbox_to_anchor=(0.5, -0.20), ncol=2, fontsize=8.4)
+    ax2.set_title("Б. Покарання: військові / УБД vs цивільні (2024-2026 рр.)", fontsize=10.3, fontweight="bold")
+    fig.suptitle("Рис. 5. Еволюція системи покарань за ст. 126-1 КК України та специфіка військових/УБД", fontsize=11.8, fontweight="bold", y=0.96)
+    fig.subplots_adjust(left=0.06, right=0.98, top=0.86, bottom=0.25, wspace=0.18)
     fig.savefig(CHARTS_DIR / "fig5_punishment_evolution_and_military.png", dpi=300)
     plt.close(fig)
 
@@ -415,8 +482,11 @@ def reproduce() -> None:
     assert acq_total == 17, f"Expected acquittals=17, got {acq_total}"
     assert mil_total == 612, f"Expected military+UBD=612, got {mil_total}"
     assert st91_total == 2539, f"Expected st91-1=2539, got {st91_total}"
-    assert phys_gap == 1721, f"Expected physical gap=1721, got {phys_gap}"
-    print("[4/4] РЕПЛІКАЦІЯ ПРОЙШЛА УСПІШНО! Усі контрольні показники статті підтверджено на 100%.")
+    assert phys_fact_post == 3581, f"Expected post-audit phys_fact=3581, got {phys_fact_post}"
+    assert phys_qual_post == 2339, f"Expected post-audit phys_qual=2339, got {phys_qual_post}"
+    assert phys_gap_post == 1132, f"Expected post-audit phys_gap=1132, got {phys_gap_post}"
+    assert confirmed_minor_n == 203, f"Expected confirmed minor victims=203, got {confirmed_minor_n}"
+    print("[4/4] РЕПЛІКАЦІЯ ПРОЙШЛА УСПІШНО! Усі контрольні показники статті (включно з аудитом та 2024-2026) підтверджено на 100%.")
 
 
 if __name__ == "__main__":
