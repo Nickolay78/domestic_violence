@@ -588,12 +588,12 @@ def reproduce() -> None:
     assert phys_qual_post == 2339, f"Expected post-audit phys_qual=2339, got {phys_qual_post}"
     assert phys_gap_post == 1132, f"Expected post-audit phys_gap=1132, got {phys_gap_post}"
     assert confirmed_minor_n == 203, f"Expected confirmed minor victims=203, got {confirmed_minor_n}"
-    assert abs(logit_mp_imp["OR"] - 1.75) <= 0.015, f"Expected mother imp OR~1.75, got {logit_mp_imp}"
-    assert abs(logit_mp_sep["OR"] - 0.64) <= 0.015, f"Expected mother sep OR~0.64, got {logit_mp_sep}"
-    assert abs(logit_mil_91["OR"] - 0.54) <= 0.015, f"Expected mil 91-1 OR~0.54, got {logit_mil_91}"
-    assert abs(logit_mil_91_no56["OR"] - 0.48) <= 0.015, f"Expected mil 91-1 no56 OR~0.48, got {logit_mil_91_no56}"
-    assert abs(logit_mil_91_noncust["OR"] - 0.47) <= 0.015, f"Expected mil 91-1 noncust OR~0.47, got {logit_mil_91_noncust}"
-    assert abs(logit_mil_cum_imp["OR"] - 1.98) <= 0.015, f"Expected mil cum imp OR~1.98, got {logit_mil_cum_imp}"
+    assert logit_mp_imp["OR"] == 1.76, f"Expected mother imp OR=1.76, got {logit_mp_imp}"
+    assert logit_mp_sep["OR"] == 0.64, f"Expected mother sep OR=0.64, got {logit_mp_sep}"
+    assert logit_mil_91["OR"] == 0.54, f"Expected mil 91-1 OR=0.54, got {logit_mil_91}"
+    assert logit_mil_91_no56["OR"] == 0.48, f"Expected mil 91-1 no56 OR=0.48, got {logit_mil_91_no56}"
+    assert logit_mil_91_noncust["OR"] == 0.47, f"Expected mil 91-1 noncust OR=0.47, got {logit_mil_91_noncust}"
+    assert logit_mil_cum_imp["OR"] == 1.98, f"Expected mil cum imp OR=1.98, got {logit_mil_cum_imp}"
     print("[4/4] РЕПЛІКАЦІЯ ПРОЙШЛА УСПІШНО! Усі контрольні показники статті (включно з аудитом, 2024-2026 та логістичними моделями OR) підтверджено на 100%.")
 
 
